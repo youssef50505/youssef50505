@@ -8,9 +8,9 @@
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/typing-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/typing-light.svg"><img src="assets/typing-light.svg" width="760" alt="Innovative Full-Stack Developer; Flutter and Dart Specialist; Spring Boot, Angular, React; Building Arabic EdTech with AI; Open Source Advocate; Always learning. Always evolving"></picture></p>
 
 <p>
-<a href="https://github.com/youssef50505"><img src="https://komarev.com/ghpvc/?username=youssef50505&label=Profile%20views&color=7c3aed&style=for-the-badge" alt="Profile views"></a>
-<a href="https://www.linkedin.com/in/youssef-hassan-ymas-8a41a7358"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin" alt="LinkedIn"></a>
-<a href="mailto:yhsn50505@gmail.com"><img src="https://img.shields.io/badge/Gmail-Contact-D14836?style=for-the-badge&logo=gmail" alt="Gmail"></a>
+<a href="https://github.com/youssef50505"><img src="https://komarev.com/ghpvc/?username=youssef50505&label=Profile%20views&color=8b5e3c&style=for-the-badge" alt="Profile views"></a>
+<a href="https://www.linkedin.com/in/youssef-hassan-ymas-8a41a7358"><img src="https://img.shields.io/badge/LinkedIn-Connect-6f4e37?style=for-the-badge&logo=linkedin" alt="LinkedIn"></a>
+<a href="mailto:yhsn50505@gmail.com"><img src="https://img.shields.io/badge/Gmail-Contact-a47148?style=for-the-badge&logo=gmail" alt="Gmail"></a>
 </p>
 
 </div>
@@ -133,23 +133,25 @@ Skills below are taken from what the code in my public repositories actually use
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://ghchart.rshah.org/A78BFA/youssef50505" />
-    <source media="(prefers-color-scheme: light)" srcset="https://ghchart.rshah.org/7c3aed/youssef50505" />
-    <img src="https://ghchart.rshah.org/7c3aed/youssef50505" alt="Youssef's Github Chart" width="800" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://ghchart.rshah.org/c9a27e/youssef50505" />
+    <source media="(prefers-color-scheme: light)" srcset="https://ghchart.rshah.org/8b5e3c/youssef50505" />
+    <img src="https://ghchart.rshah.org/8b5e3c/youssef50505" alt="Youssef's Github Chart" width="800" />
   </picture>
 </div>
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=youssef50505&theme=tokyonight&hide_border=true&background=0d1117&ring=a78bfa&fire=a78bfa&currStreakLabel=a78bfa" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=youssef50505&theme=default&hide_border=true&ring=7c3aed&fire=7c3aed&currStreakLabel=7c3aed" />
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=youssef50505&theme=default&hide_border=true&ring=7c3aed&fire=7c3aed&currStreakLabel=7c3aed" alt="GitHub Streak" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=youssef50505&theme=default&hide_border=true&background=1f1611&ring=c9a27e&fire=d9a86c&currStreakLabel=d9a86c&currStreakNum=f5ebe0&sideNums=f5ebe0&sideLabels=d9c2a7&dates=d9c2a7" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=youssef50505&theme=default&hide_border=true&background=faf3e8&ring=8b5e3c&fire=9c6b3f&currStreakLabel=8b5e3c&currStreakNum=3b2a20&sideNums=3b2a20&sideLabels=6f4e37&dates=6f4e37" />
+    <img src="https://github-readme-streak-stats.herokuapp.com/?user=youssef50505&theme=default&hide_border=true&background=faf3e8&ring=8b5e3c&fire=9c6b3f&currStreakLabel=8b5e3c&currStreakNum=3b2a20&sideNums=3b2a20&sideLabels=6f4e37&dates=6f4e37" alt="GitHub Streak" />
   </picture>
 </div>
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg"><img src="assets/divider-light.svg" width="700" alt=""></picture></p>
 
 ## <img src="assets/i-play.svg" width="26" height="26" align="center" alt=""> Quran Kareem
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/quran-3d-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/quran-3d-light.svg"><img src="assets/quran-3d-light.svg" width="760" alt="Rotating eight-pointed Islamic star"></picture></p>
 
 GitHub profiles cannot play audio inside the page, so each card links to the recitation. Spotify opens without an account.
 

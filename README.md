@@ -147,14 +147,6 @@ Skills below are taken from what the code in my public repositories actually use
   </picture>
 </div>
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=youssef50505&theme=tokyonight&hide_border=true&area=true&bg_color=0d1117&color=a78bfa" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=youssef50505&theme=default&hide_border=true&area=true&color=7c3aed" />
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=youssef50505&theme=default&hide_border=true&area=true&color=7c3aed" width="100%" alt="Activity Graph" />
-  </picture>
-</div>
-
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg"><img src="assets/divider-light.svg" width="700" alt=""></picture></p>
 
 ## <img src="assets/i-quote.svg" width="26" height="26" align="center" alt=""> Inspiration

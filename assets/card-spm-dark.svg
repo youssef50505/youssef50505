@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="104" viewBox="0 0 380 104" role="img" aria-label="Music on Spotify"><title>Music on Spotify</title>
+<defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1a1b27"/><stop offset="1" stop-color="#241b3d"/></linearGradient>
+<linearGradient id="i" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22c55e"/><stop offset="1" stop-color="#166534"/></linearGradient></defs>
+<rect x="1" y="1" width="378" height="102" rx="16" fill="url(#b)" stroke="#a78bfa" stroke-opacity=".45" stroke-width="2"/>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0" dur="4s" repeatCount="indefinite"/>
+<rect x="20" y="22" width="60" height="60" rx="16" fill="url(#i)"/>
+<g transform="translate(32 34) scale(1.5)" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M7 9.500c3.500-1 7-.800 10 1M7.500 12.500c3-.800 6-.600 8.500.900M8 15.500c2.500-.600 5-.400 7 .700"/></g></g>
+<text x="98" y="52" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#f3f0ff">Music on Spotify</text>
+<text x="98" y="76" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#c4b5fd">Today's Top Hits</text></svg>

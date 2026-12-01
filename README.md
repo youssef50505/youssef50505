@@ -3,9 +3,9 @@
 # Welcome to My Digital Universe
 ### Crafting Seamless Experiences with Flutter & Full-Stack Technologies
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg"><img src="assets/banner-light.svg" width="1000" alt="Youssef Hassan, digital universe banner"></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets-warm/banner-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets-warm/banner-light.svg"><img src="assets-warm/banner-light.svg" width="1000" alt="Youssef Hassan, digital universe banner"></picture></p>
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/typing-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/typing-light.svg"><img src="assets/typing-light.svg" width="760" alt="Innovative Full-Stack Developer; Flutter and Dart Specialist; Spring Boot, Angular, React; Building Arabic EdTech with AI; Open Source Advocate; Always learning. Always evolving"></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets-warm/typing-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets-warm/typing-light.svg"><img src="assets-warm/typing-light.svg" width="760" alt="Innovative Full-Stack Developer; Flutter and Dart Specialist; Spring Boot, Angular, React; Building Arabic EdTech with AI; Open Source Advocate; Always learning. Always evolving"></picture></p>
 
 <p>
 <a href="https://github.com/youssef50505"><img src="https://komarev.com/ghpvc/?username=youssef50505&label=Profile%20views&color=8b5e3c&style=for-the-badge" alt="Profile views"></a>
@@ -15,9 +15,9 @@
 
 </div>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg"><img src="assets/divider-light.svg" width="700" alt=""></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets-warm/divider-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets-warm/divider-light.svg"><img src="assets-warm/divider-light.svg" width="700" alt=""></picture></p>
 
-## <img src="assets/i-user.svg" width="26" height="26" align="center" alt=""> The Developer Object
+## <img src="assets-warm/i-user.svg" width="26" height="26" align="center" alt=""> The Developer Object
 
 
 ```dart
@@ -47,28 +47,28 @@ class Developer {
 }
 ```
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg"><img src="assets/divider-light.svg" width="700" alt=""></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets-warm/divider-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets-warm/divider-light.svg"><img src="assets-warm/divider-light.svg" width="700" alt=""></picture></p>
 
-## <img src="assets/i-code.svg" width="26" height="26" align="center" alt=""> My Arsenal
+## <img src="assets-warm/i-code.svg" width="26" height="26" align="center" alt=""> My Arsenal
 
 
 Skills below are taken from what the code in my public repositories actually uses (dependency files, build files and source), not from a wish list. The evidence table at the end of this section names the repository for each one.
 
-### <img src="assets/i-mobile.svg" width="22" height="22" align="center" alt=""> Mobile & Frontend
+### <img src="assets-warm/i-mobile.svg" width="22" height="22" align="center" alt=""> Mobile & Frontend
 
-<table><tr><td align="center" width="16%"><img src="assets/b-flutter.svg" width="72" height="78" alt="Flutter"><br>Flutter</td><td align="center" width="16%"><img src="assets/b-dart.svg" width="72" height="78" alt="Dart"><br>Dart</td><td align="center" width="16%"><img src="assets/b-angular.svg" width="72" height="78" alt="Angular"><br>Angular</td><td align="center" width="16%"><img src="assets/b-react.svg" width="72" height="78" alt="React"><br>React</td><td align="center" width="16%"><img src="assets/b-typescript.svg" width="72" height="78" alt="TypeScript"><br>TypeScript</td><td align="center" width="16%"><img src="assets/b-tailwind.svg" width="72" height="78" alt="Tailwind CSS"><br>Tailwind CSS</td></tr></table>
+<table><tr><td align="center" width="16%"><img src="assets-warm/b-flutter.svg" width="72" height="78" alt="Flutter"><br>Flutter</td><td align="center" width="16%"><img src="assets-warm/b-dart.svg" width="72" height="78" alt="Dart"><br>Dart</td><td align="center" width="16%"><img src="assets-warm/b-angular.svg" width="72" height="78" alt="Angular"><br>Angular</td><td align="center" width="16%"><img src="assets-warm/b-react.svg" width="72" height="78" alt="React"><br>React</td><td align="center" width="16%"><img src="assets-warm/b-typescript.svg" width="72" height="78" alt="TypeScript"><br>TypeScript</td><td align="center" width="16%"><img src="assets-warm/b-tailwind.svg" width="72" height="78" alt="Tailwind CSS"><br>Tailwind CSS</td></tr></table>
 
-### <img src="assets/i-server.svg" width="22" height="22" align="center" alt=""> Backend & Database
+### <img src="assets-warm/i-server.svg" width="22" height="22" align="center" alt=""> Backend & Database
 
-<table><tr><td align="center" width="16%"><img src="assets/b-java.svg" width="72" height="78" alt="Java"><br>Java</td><td align="center" width="16%"><img src="assets/b-spring.svg" width="72" height="78" alt="Spring Boot"><br>Spring Boot</td><td align="center" width="16%"><img src="assets/b-python.svg" width="72" height="78" alt="Python"><br>Python</td><td align="center" width="16%"><img src="assets/b-fastapi.svg" width="72" height="78" alt="FastAPI"><br>FastAPI</td><td align="center" width="16%"><img src="assets/b-postgres.svg" width="72" height="78" alt="PostgreSQL"><br>PostgreSQL</td><td align="center" width="16%"><img src="assets/b-redis.svg" width="72" height="78" alt="Redis"><br>Redis</td></tr></table>
+<table><tr><td align="center" width="16%"><img src="assets-warm/b-java.svg" width="72" height="78" alt="Java"><br>Java</td><td align="center" width="16%"><img src="assets-warm/b-spring.svg" width="72" height="78" alt="Spring Boot"><br>Spring Boot</td><td align="center" width="16%"><img src="assets-warm/b-python.svg" width="72" height="78" alt="Python"><br>Python</td><td align="center" width="16%"><img src="assets-warm/b-fastapi.svg" width="72" height="78" alt="FastAPI"><br>FastAPI</td><td align="center" width="16%"><img src="assets-warm/b-postgres.svg" width="72" height="78" alt="PostgreSQL"><br>PostgreSQL</td><td align="center" width="16%"><img src="assets-warm/b-redis.svg" width="72" height="78" alt="Redis"><br>Redis</td></tr></table>
 
-### <img src="assets/i-terminal.svg" width="22" height="22" align="center" alt=""> DevOps & Tooling
+### <img src="assets-warm/i-terminal.svg" width="22" height="22" align="center" alt=""> DevOps & Tooling
 
-<table><tr><td align="center" width="20%"><img src="assets/b-docker.svg" width="72" height="78" alt="Docker"><br>Docker</td><td align="center" width="20%"><img src="assets/b-git.svg" width="72" height="78" alt="Git"><br>Git</td><td align="center" width="20%"><img src="assets/b-githubactions.svg" width="72" height="78" alt="GitHub Actions"><br>GitHub Actions</td><td align="center" width="20%"><img src="assets/b-electron.svg" width="72" height="78" alt="Electron"><br>Electron</td><td align="center" width="20%"><img src="assets/b-vite.svg" width="72" height="78" alt="Vite"><br>Vite</td></tr></table>
+<table><tr><td align="center" width="20%"><img src="assets-warm/b-docker.svg" width="72" height="78" alt="Docker"><br>Docker</td><td align="center" width="20%"><img src="assets-warm/b-git.svg" width="72" height="78" alt="Git"><br>Git</td><td align="center" width="20%"><img src="assets-warm/b-githubactions.svg" width="72" height="78" alt="GitHub Actions"><br>GitHub Actions</td><td align="center" width="20%"><img src="assets-warm/b-electron.svg" width="72" height="78" alt="Electron"><br>Electron</td><td align="center" width="20%"><img src="assets-warm/b-vite.svg" width="72" height="78" alt="Vite"><br>Vite</td></tr></table>
 
-### <img src="assets/i-planet.svg" width="22" height="22" align="center" alt=""> AI, 3D & Data
+### <img src="assets-warm/i-planet.svg" width="22" height="22" align="center" alt=""> AI, 3D & Data
 
-<table><tr><td align="center" width="20%"><img src="assets/b-gemini.svg" width="72" height="78" alt="Gemini API"><br>Gemini API</td><td align="center" width="20%"><img src="assets/b-tensorflow.svg" width="72" height="78" alt="TensorFlow.js"><br>TensorFlow.js</td><td align="center" width="20%"><img src="assets/b-unity.svg" width="72" height="78" alt="Unity (C#)"><br>Unity (C#)</td><td align="center" width="20%"><img src="assets/b-blender.svg" width="72" height="78" alt="Blender (bpy)"><br>Blender (bpy)</td><td align="center" width="20%"><img src="assets/b-threejs.svg" width="72" height="78" alt="Three.js"><br>Three.js</td></tr></table>
+<table><tr><td align="center" width="20%"><img src="assets-warm/b-gemini.svg" width="72" height="78" alt="Gemini API"><br>Gemini API</td><td align="center" width="20%"><img src="assets-warm/b-tensorflow.svg" width="72" height="78" alt="TensorFlow.js"><br>TensorFlow.js</td><td align="center" width="20%"><img src="assets-warm/b-unity.svg" width="72" height="78" alt="Unity (C#)"><br>Unity (C#)</td><td align="center" width="20%"><img src="assets-warm/b-blender.svg" width="72" height="78" alt="Blender (bpy)"><br>Blender (bpy)</td><td align="center" width="20%"><img src="assets-warm/b-threejs.svg" width="72" height="78" alt="Three.js"><br>Three.js</td></tr></table>
 
 
 <details>
@@ -93,9 +93,9 @@ Skills below are taken from what the code in my public repositories actually use
 
 </details>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg"><img src="assets/divider-light.svg" width="700" alt=""></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets-warm/divider-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets-warm/divider-light.svg"><img src="assets-warm/divider-light.svg" width="700" alt=""></picture></p>
 
-## <img src="assets/i-rocket.svg" width="26" height="26" align="center" alt=""> Featured Innovations
+## <img src="assets-warm/i-rocket.svg" width="26" height="26" align="center" alt=""> Featured Innovations
 
 
 <div align="center">
@@ -109,9 +109,9 @@ Skills below are taken from what the code in my public repositories actually use
 
 </div>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg"><img src="assets/divider-light.svg" width="700" alt=""></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets-warm/divider-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets-warm/divider-light.svg"><img src="assets-warm/divider-light.svg" width="700" alt=""></picture></p>
 
-## <img src="assets/i-repo.svg" width="26" height="26" align="center" alt=""> Repositories
+## <img src="assets-warm/i-repo.svg" width="26" height="26" align="center" alt=""> Repositories
 
 
 | Repository | What the code is |
@@ -126,9 +126,9 @@ Skills below are taken from what the code in my public repositories actually use
 | [youssef50505/NASASPACEAPPS](https://github.com/youssef50505/NASASPACEAPPS) | Python and Blender terrain scripts using rasterio and NumPy |
 | [youssef50505/java_mange_hospital](https://github.com/youssef50505/java_mange_hospital) | Java Swing hospital management GUI |
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg"><img src="assets/divider-light.svg" width="700" alt=""></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets-warm/divider-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets-warm/divider-light.svg"><img src="assets-warm/divider-light.svg" width="700" alt=""></picture></p>
 
-## <img src="assets/i-chart.svg" width="26" height="26" align="center" alt=""> Activity & Stats
+## <img src="assets-warm/i-chart.svg" width="26" height="26" align="center" alt=""> Activity & Stats
 
 
 <div align="center">
@@ -147,33 +147,33 @@ Skills below are taken from what the code in my public repositories actually use
   </picture>
 </div>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg"><img src="assets/divider-light.svg" width="700" alt=""></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets-warm/divider-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets-warm/divider-light.svg"><img src="assets-warm/divider-light.svg" width="700" alt=""></picture></p>
 
-## <img src="assets/i-play.svg" width="26" height="26" align="center" alt=""> Quran Kareem
+## <img src="assets-warm/i-play.svg" width="26" height="26" align="center" alt=""> Quran Kareem
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/quran-3d-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/quran-3d-light.svg"><img src="assets/quran-3d-light.svg" width="760" alt="Rotating eight-pointed Islamic star"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets-warm/quran-3d-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets-warm/quran-3d-light.svg"><img src="assets-warm/quran-3d-light.svg" width="760" alt="Rotating eight-pointed Islamic star"></picture></p>
 
 GitHub profiles cannot play audio inside the page, so each card links to the recitation. Spotify opens without an account.
 
 <div align="center">
 
-<a href="https://quran.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-quran-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-quran-light.svg"><img src="assets/card-quran-light.svg" width="380" alt="Read and listen to the Quran"></picture></a>
-<a href="https://mp3quran.net/ar"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-audio-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-audio-light.svg"><img src="assets/card-audio-light.svg" width="380" alt="Quran audio by reciter"></picture></a>
+<a href="https://quran.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets-warm/card-quran-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets-warm/card-quran-light.svg"><img src="assets-warm/card-quran-light.svg" width="380" alt="Read and listen to the Quran"></picture></a>
+<a href="https://mp3quran.net/ar"><picture><source media="(prefers-color-scheme: dark)" srcset="assets-warm/card-audio-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets-warm/card-audio-light.svg"><img src="assets-warm/card-audio-light.svg" width="380" alt="Quran audio by reciter"></picture></a>
 
-<a href="https://open.spotify.com/album/485V9nMD70JTzbdYpxPp4W"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-spq-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-spq-light.svg"><img src="assets/card-spq-light.svg" width="380" alt="Quran recitation on Spotify"></picture></a>
+<a href="https://open.spotify.com/album/485V9nMD70JTzbdYpxPp4W"><picture><source media="(prefers-color-scheme: dark)" srcset="assets-warm/card-spq-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets-warm/card-spq-light.svg"><img src="assets-warm/card-spq-light.svg" width="380" alt="Quran recitation on Spotify"></picture></a>
 
 </div>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg"><img src="assets/divider-light.svg" width="700" alt=""></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets-warm/divider-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets-warm/divider-light.svg"><img src="assets-warm/divider-light.svg" width="700" alt=""></picture></p>
 
-## <img src="assets/i-quote.svg" width="26" height="26" align="center" alt=""> Inspiration
+## <img src="assets-warm/i-quote.svg" width="26" height="26" align="center" alt=""> Inspiration
 
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/quotes-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/quotes-light.svg"><img src="assets/quotes-light.svg" width="800" alt="First solve the problem then write the code; Talk is cheap, show me the code; Make it work, make it right, make it fast"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets-warm/quotes-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets-warm/quotes-light.svg"><img src="assets-warm/quotes-light.svg" width="800" alt="First solve the problem then write the code; Talk is cheap, show me the code; Make it work, make it right, make it fast"></picture></p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg"><img src="assets/divider-light.svg" width="700" alt=""></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets-warm/divider-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets-warm/divider-light.svg"><img src="assets-warm/divider-light.svg" width="700" alt=""></picture></p>
 
-## <img src="assets/i-snake.svg" width="26" height="26" align="center" alt=""> Evolution
+## <img src="assets-warm/i-snake.svg" width="26" height="26" align="center" alt=""> Evolution
 
 
 <div align="center">
@@ -184,4 +184,4 @@ GitHub profiles cannot play audio inside the page, so each card links to the rec
 </picture>
 </div>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg"><img src="assets/footer-light.svg" width="1000" alt=""></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets-warm/footer-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets-warm/footer-light.svg"><img src="assets-warm/footer-light.svg" width="1000" alt=""></picture></p>

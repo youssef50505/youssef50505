@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="84" height="92" viewBox="0 0 84 92" role="img" aria-label="Redis"><title>Redis</title>
+<defs><linearGradient id="t" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f87171"/><stop offset="1" stop-color="#991b1b"/></linearGradient></defs>
+<ellipse cx="42" cy="84" rx="22" ry="4" fill="#991b1b" opacity=".35"><animate attributeName="rx" values="22;16;22" dur="3.4s" begin="0.8999999999999999s" repeatCount="indefinite"/></ellipse>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="3.4s" begin="0.8999999999999999s" repeatCount="indefinite" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1" keyTimes="0;.5;1"/>
+<rect x="12" y="16" width="60" height="56" rx="15" fill="#991b1b" opacity=".9"/><rect x="12" y="10" width="60" height="56" rx="15" fill="url(#t)"/>
+<rect x="12.750" y="10.750" width="58.500" height="54.500" rx="14.500" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="1.500"/>
+<g transform="translate(24 22) scale(1.5)" fill="none" stroke="#fff" stroke-width="1.800" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 9 4-9 4-9-4Z"/><path d="m3 12 9 4 9-4M3 17l9 4 9-4"/></g></g></svg>

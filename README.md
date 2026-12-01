@@ -149,23 +149,16 @@ Skills below are taken from what the code in my public repositories actually use
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg"><img src="assets/divider-light.svg" width="700" alt=""></picture></p>
 
-## <img src="assets/i-play.svg" width="26" height="26" align="center" alt=""> Play &amp; Listen
+## <img src="assets/i-play.svg" width="26" height="26" align="center" alt=""> Quran Kareem
 
-GitHub profiles cannot play audio or run games inside the page, so each card links to the real thing. Spotify links open without an account.
+GitHub profiles cannot play audio inside the page, so each card links to the recitation. Spotify opens without an account.
 
 <div align="center">
-
-<a href="https://www.chess.com/play"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-chess-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-chess-light.svg"><img src="assets/card-chess-light.svg" width="380" alt="Play chess"></picture></a>
-<a href="https://play2048.co/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-g2048-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-g2048-light.svg"><img src="assets/card-g2048-light.svg" width="380" alt="Play 2048"></picture></a>
-
-<a href="https://tetris.com/play-tetris"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-tetris-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-tetris-light.svg"><img src="assets/card-tetris-light.svg" width="380" alt="Play Tetris"></picture></a>
-<a href="https://www.nytimes.com/games/wordle/index.html"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-wordle-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-wordle-light.svg"><img src="assets/card-wordle-light.svg" width="380" alt="Play Wordle"></picture></a>
 
 <a href="https://quran.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-quran-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-quran-light.svg"><img src="assets/card-quran-light.svg" width="380" alt="Read and listen to the Quran"></picture></a>
 <a href="https://mp3quran.net/ar"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-audio-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-audio-light.svg"><img src="assets/card-audio-light.svg" width="380" alt="Quran audio by reciter"></picture></a>
 
 <a href="https://open.spotify.com/album/485V9nMD70JTzbdYpxPp4W"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-spq-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-spq-light.svg"><img src="assets/card-spq-light.svg" width="380" alt="Quran recitation on Spotify"></picture></a>
-<a href="https://open.spotify.com/playlist/37i9dQZF1DXcBWIGoYBM5M"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-spm-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-spm-light.svg"><img src="assets/card-spm-light.svg" width="380" alt="Music on Spotify"></picture></a>
 
 </div>
 

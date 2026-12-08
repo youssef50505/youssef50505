@@ -1,8 +1,8 @@
 <div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets-warm/hero-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets-warm/hero-light.svg">
-  <img src="assets-warm/hero-light.svg" width="1000" alt="Youssef Hassan, full-stack developer">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
+  <img src="assets/hero-light.svg" width="1000" alt="Youssef Hassan, full-stack developer">
 </picture>
 </div>
 
@@ -36,5 +36,4 @@ My main work is **PharmaCore**, a complete pharmacy management system (point of 
 ## Contact
 
 - GitHub: [@youssef50505](https://github.com/youssef50505)
-- LinkedIn: [youssef-hassan-ymas](https://www.linkedin.com/in/youssef-hassan-ymas-8a41a7358)
 - Email: [yhsn50505@gmail.com](mailto:yhsn50505@gmail.com)

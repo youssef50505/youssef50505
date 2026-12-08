@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-label="Welcome to my digital universe, Youssef Hassan"><title>Youssef Hassan</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-label="Youssef Hassan, full-stack developer"><title>Youssef Hassan</title>
 <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1f1611"/><stop offset="1" stop-color="#33241a"/></linearGradient>
 <linearGradient id="tx" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f5ebe0"/><stop offset="1" stop-color="#a9714b"/></linearGradient>
 <linearGradient id="sw" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#d9a86c" stop-opacity="0"/><stop offset=".5" stop-color="#d9a86c"/><stop offset="1" stop-color="#d9a86c" stop-opacity="0"/></linearGradient>
@@ -15,8 +15,8 @@
 <polygon points="1100,266 1129.444,283.0 1100,300 1070.556,283.0" fill="#e3c9a8"/><polygon points="1070.556,283.0 1100,300 1100,334 1070.556,317.0" fill="#7a4f30"/><polygon points="1129.444,283.0 1100,300 1100,334 1129.444,317.0" fill="#3a2415"/>
 <polyline points="1070.556,283.0 1100,300 1129.444,283.0" fill="none" stroke="#fff" stroke-opacity=".4" stroke-width="1.5"/></g></g>
 <g transform="translate(965 183)" stroke="#fff" stroke-width="8" stroke-linecap="round"><path d="M-14 8l9-18 5 10 5-10 9 18" fill="none"/><animate attributeName="opacity" values=".95;.5;.95" dur="3s" repeatCount="indefinite"/></g>
-<text x="64" y="150" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" fill="#d9a86c" letter-spacing="7">YOUSSEF HASSAN, DEVELOPER</text>
-<text x="64" y="240" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="92" font-weight="800" fill="url(#tx)" letter-spacing="-2">Digital Universe</text>
+<text x="64" y="150" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" fill="#d9a86c" letter-spacing="7">FULL-STACK DEVELOPER</text>
+<text x="64" y="240" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="92" font-weight="800" fill="url(#tx)" letter-spacing="-2">Youssef Hassan</text>
 <rect x="64" y="264" width="470" height="5" rx="2.5" fill="#a9714b" opacity=".55"/><rect x="64" y="264" width="160" height="5" rx="2.5" fill="url(#sw)"><animate attributeName="x" values="64;374;64" dur="3.4s" repeatCount="indefinite"/></rect>
-<text x="64" y="316" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="25" fill="#f5ebe0">Crafting seamless experiences with Flutter and full-stack technologies</text>
-<text x="64" y="358" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" fill="#d9c2a7">Cairo, Egypt  |  Software Developer at NTG Clarity</text></svg>
+<text x="64" y="316" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="25" fill="#f5ebe0">Pharmacy systems, Arabic tools and developer utilities</text>
+<text x="64" y="358" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" fill="#d9c2a7">Ismailia, Egypt  |  Full-stack developer</text></svg>

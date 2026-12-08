@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="104" viewBox="0 0 380 104" role="img" aria-label="Quran Kareem"><title>Quran Kareem</title>
+<defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#faf3e8"/><stop offset="1" stop-color="#efe0cc"/></linearGradient>
+<linearGradient id="i" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d2a679"/><stop offset="1" stop-color="#7a5230"/></linearGradient></defs>
+<rect x="1" y="1" width="378" height="102" rx="16" fill="url(#b)" stroke="#8b5e3c" stroke-opacity=".45" stroke-width="2"/>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0" dur="4s" repeatCount="indefinite"/>
+<rect x="20" y="22" width="60" height="60" rx="16" fill="url(#i)"/>
+<g transform="translate(32 34) scale(1.5)" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5c3-1.500 6-1.500 8 .5 2-2 5-2 8-.5v14c-3-1.500-6-1.500-8 .5-2-2-5-2-8-.5Z"/><path d="M12 5.500V19.500"/></g></g>
+<text x="98" y="52" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#3b2a20">Quran Kareem</text>
+<text x="98" y="76" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#6f4e37">Read and listen, quran.com</text></svg>

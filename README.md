@@ -1,8 +1,8 @@
 <div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets-warm/banner-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets-warm/banner-light.svg">
-  <img src="assets-warm/banner-light.svg" width="1000" alt="Youssef Hassan, full-stack developer">
+  <source media="(prefers-color-scheme: dark)" srcset="assets-warm/hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets-warm/hero-light.svg">
+  <img src="assets-warm/hero-light.svg" width="1000" alt="Youssef Hassan, full-stack developer">
 </picture>
 </div>
 

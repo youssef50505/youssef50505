@@ -19,4 +19,4 @@
 <text x="64" y="240" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="92" font-weight="800" fill="url(#tx)" letter-spacing="-2">Digital Universe</text>
 <rect x="64" y="264" width="470" height="5" rx="2.5" fill="#a9714b" opacity=".55"/><rect x="64" y="264" width="160" height="5" rx="2.5" fill="url(#sw)"><animate attributeName="x" values="64;374;64" dur="3.4s" repeatCount="indefinite"/></rect>
 <text x="64" y="316" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="25" fill="#3b2a20">Crafting seamless experiences with Flutter and full-stack technologies</text>
-<text x="64" y="358" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" fill="#6f4e37">Cairo, Egypt  |  Software Developer at NTG Clarity</text></svg>
+<text x="64" y="358" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" fill="#6f4e37">Cairo, Egypt  |  Trainee at NTG</text></svg>

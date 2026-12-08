@@ -24,7 +24,7 @@
 class Developer {
   final String name     = "Youssef Hassan";
   final String location = "Cairo, Egypt";
-  final String role     = "Software Developer @ NTG Clarity";
+  final String role     = "Trainee @ NTG";
 
   final List<String> expertise = [
     "Cross-Platform Mobile (Flutter)",
@@ -103,8 +103,8 @@ Skills below are taken from what the code in my public repositories actually use
 | Project | Description | Tech Stack | Link |
 | :--- | :--- | :--- | :---: |
 | **PharmaCore** | Pharmacy management system for the Egyptian market | FastAPI, React, TypeScript, Electron | [youssef50505/PharmaCore](https://github.com/youssef50505/PharmaCore) |
-| **نهج المسلم** | Islamic guidance web application with modern UI | Angular, Tailwind CSS | [Live demo](https://islamek-aovy.vercel.app/) |
-| **فهمك علينا** | AI-powered Arabic educational platform using Gemini | Flutter, Spring Boot, PostgreSQL | [youssef50505/Fahmak_3alena](https://github.com/youssef50505/Fahmak_3alena) |
+| **نهج المسلم** | Islamic guidance web application with modern UI | Next.js, Tailwind CSS | [Live demo](https://islamek-aovy.vercel.app/) |
+| **فهمك علينا** | AI-powered Arabic educational platform using Gemini | Angular, Spring Boot, PostgreSQL | [youssef50505/Fahmak_3alena](https://github.com/youssef50505/Fahmak_3alena) |
 | **Sign Language** | Real-time sign language to text translator | React, TensorFlow.js, MediaPipe | [youssef50505/AI-SIGN-TRANSLATOR](https://github.com/youssef50505/AI-SIGN-TRANSLATOR) |
 
 </div>

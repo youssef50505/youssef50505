@@ -237,7 +237,8 @@ def render_svg(window: list[Day], start: dt.date, end: dt.date, theme: str) -> s
         + esc(
             "Each of the 53 vertical threads is one week of GitHub's public contribution calendar. "
             "Each rounded block marks a day with contributions; four colour steps encode GitHub's "
-            "own contribution level. Quiet stretches are shown as bare threads."
+            "own contribution level. Quiet stretches are shown as bare threads. The weave "
+            "draws itself once when the plate loads; without animation the finished weave is shown."
         )
         + "</desc>"
     )
@@ -307,7 +308,17 @@ def render_svg(window: list[Day], start: dt.date, end: dt.date, theme: str) -> s
             f'<rect x="{x:g}" y="{y:g}" width="{CELL:g}" height="{CELL:g}" rx="2.6" '
             f'fill="{colour}"><title>{esc(fmt_date(day.date))}: {fmt_num(day.count)}</title></rect>'
         )
-    add("  <g>" + "".join(cells) + "</g>")
+    # The weave draws itself once on load, left to right. The reveal rect's default width is
+    # the full plate, so a renderer that does not run SMIL shows the finished weave, never a
+    # blank one; the animation only adds the reveal.
+    add(
+        '  <defs><clipPath id="weave-reveal">'
+        f'<rect x="0" y="0" width="{WIDTH}" height="{HEIGHT}">'
+        f'<animate attributeName="width" from="0" to="{WIDTH}" dur="2.4s" begin="0.2s" '
+        'fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.22 0 0.16 1"/>'
+        "</rect></clipPath></defs>"
+    )
+    add('  <g clip-path="url(#weave-reveal)">' + "".join(cells) + "</g>")
 
     # Right-hand data panel.
     add(

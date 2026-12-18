@@ -1,0 +1,4 @@
+art/.fonts/
+art/build/
+__pycache__/
+*.pyc

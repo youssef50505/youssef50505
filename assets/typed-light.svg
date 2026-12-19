@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 148" width="1440" height="148" role="img" aria-labelledby="typed-title typed-desc">
+<title id="typed-title">A line of the profile that writes itself.</title>
+<desc id="typed-desc">The sentence reads: Arabic-first software, built in Cairo. It is written out one letter at a time, once, and then stays. With animation unavailable the whole sentence is already there.</desc>
+<rect width="1440" height="148" fill="#F3EEE3"/>
+<rect x="0.75" y="0.75" width="1438.5" height="146.5" fill="none" stroke="rgba(17,20,25,0.26)" stroke-width="1.5"/>
+<rect x="44" y="34" width="9" height="9" fill="#C93410"/>
+<text x="62" y="44" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="15" font-weight="500" fill="#1B35D6" letter-spacing="2.4">FIG. 02 / LIVE TYPE</text>
+<text x="1396" y="44" text-anchor="end" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#5C6068" letter-spacing="1.8">WRITTEN ONCE, THEN STILL</text>
+<clipPath id="ty"><rect x="44" y="62" width="1352" height="58"><animate attributeName="width" values="0;30;47;70;96;107;131;145;159;170;187;210;224;236;259;285;299;313;345;369;385;408;420;432;457;483;495;506;520;532;544;569;581;611;635;646;663;688;700;1352" keyTimes="0;0.0199;0.0398;0.0598;0.0797;0.0996;0.1195;0.1395;0.1594;0.1793;0.1992;0.2192;0.2391;0.2685;0.2884;0.3083;0.3283;0.3482;0.3681;0.3880;0.4080;0.4279;0.4934;0.5228;0.5427;0.5626;0.5825;0.6025;0.6224;0.6518;0.6717;0.6917;0.7211;0.7410;0.7609;0.7808;0.8008;0.8207;0.8861;1" dur="5.27s" begin="0s" fill="freeze" calcMode="discrete"/></rect></clipPath>
+<g clip-path="url(#ty)"><text x="44" y="106" font-family="'Space Grotesk','Segoe UI',Helvetica,Arial,sans-serif" font-size="42" font-weight="700" fill="#111419" letter-spacing="-0.5">Arabic-first software, built in Cairo.</text></g>
+</svg>

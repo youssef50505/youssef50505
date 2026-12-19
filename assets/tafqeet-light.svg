@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" width="960" height="440" role="img" aria-labelledby="taf-title taf-desc">
+<title id="taf-title">Fig. 04, Tafqeet: a pound amount written out in Arabic words.</title>
+<desc id="taf-desc">The amount 1,250.75 is written out in Arabic words, right to left, the way a cheque is filled in: one thousand two hundred and fifty Egyptian pounds and seventy-five piastres, and nothing else. With animation unavailable the finished sentence is shown still.</desc>
+<rect width="960" height="440" fill="#F3EEE3"/>
+<rect x="0.75" y="0.75" width="958.5" height="438.5" fill="none" stroke="rgba(17,20,25,0.26)" stroke-width="1.5"/>
+<rect x="44" y="34" width="9" height="9" fill="#C93410"/>
+<text x="62" y="44" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="15" font-weight="500" fill="#1B35D6" letter-spacing="2.4">FIG. 04 / TAFQEET</text>
+<text x="916" y="44" text-anchor="end" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#5C6068" letter-spacing="1.8">A CHEQUE, IN WORDS</text>
+<text x="44" y="104" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#5C6068" letter-spacing="2">AMOUNT</text>
+<text x="44" y="152" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="40" font-weight="500" fill="#111419">1,250.75</text>
+<text x="44" y="178" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#5C6068" letter-spacing="2">EGP</text>
+<line x1="44" y1="196" x2="352" y2="196" stroke="rgba(17,20,25,0.34)" stroke-width="1"/>
+<text x="44" y="222" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#5C6068">Figures above, words below.</text>
+<text x="44" y="242" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#5C6068">A wrong word voids the paper.</text>
+<clipPath id="tf0"><rect x="435" y="94" width="473" height="46"><animate attributeName="width" values="0;0;473;473" keyTimes="0;0.1395;0.4302;1" dur="8.6s" begin="0s" fill="freeze" calcMode="linear"/><animate attributeName="x" values="908;908;435;435" keyTimes="0;0.1395;0.4302;1" dur="8.6s" begin="0s" fill="freeze" calcMode="linear"/></rect></clipPath>
+<g clip-path="url(#tf0)"><text x="908" y="128" text-anchor="end" font-family="'IBM Plex Sans Arabic','Noto Naskh Arabic','Noto Sans Arabic','Segoe UI','Geeza Pro',Tahoma,sans-serif" font-size="29" fill="#111419">فقط ألف ومائتان وخمسون جنيهاً مصرياً</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.1395;0.4302;0.4767;1" dur="8.6s" begin="0s" fill="freeze" calcMode="linear"/><animateTransform attributeName="transform" type="translate" values="908 102;908 102;435 102;435 102" keyTimes="0;0.1395;0.4302;1" dur="8.6s" begin="0s" fill="freeze" calcMode="linear"/><line x1="0" y1="0" x2="0" y2="36" stroke="#C93410" stroke-width="2"/></g>
+<clipPath id="tf1"><rect x="575" y="146" width="333" height="46"><animate attributeName="width" values="0;0;333;333" keyTimes="0;0.4767;0.7674;1" dur="8.6s" begin="0s" fill="freeze" calcMode="linear"/><animate attributeName="x" values="908;908;575;575" keyTimes="0;0.4767;0.7674;1" dur="8.6s" begin="0s" fill="freeze" calcMode="linear"/></rect></clipPath>
+<g clip-path="url(#tf1)"><text x="908" y="180" text-anchor="end" font-family="'IBM Plex Sans Arabic','Noto Naskh Arabic','Noto Sans Arabic','Segoe UI','Geeza Pro',Tahoma,sans-serif" font-size="29" fill="#111419">وخمسة وسبعون قرشاً لا غير</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.4767;0.7674;0.8140;1" dur="8.6s" begin="0s" fill="freeze" calcMode="linear"/><animateTransform attributeName="transform" type="translate" values="908 154;908 154;575 154;575 154" keyTimes="0;0.4767;0.7674;1" dur="8.6s" begin="0s" fill="freeze" calcMode="linear"/><line x1="0" y1="0" x2="0" y2="36" stroke="#C93410" stroke-width="2"/></g>
+<text x="908" y="292" text-anchor="end" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#5C6068" letter-spacing="2">1,250.75 EGP, IN WORDS</text>
+<line x1="44" y1="318" x2="908" y2="318" stroke="rgba(17,20,25,0.34)" stroke-width="1"/>
+<text x="44" y="348" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#5C6068">Arabic-Indic and Persian digits, the Arabic decimal mark, and every</text>
+<text x="44" y="368" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#5C6068">separator a clerk might type all read as the same amount.</text>
+<text x="44" y="396" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#5C6068">What it cannot read, it refuses with a coded message.</text>
+<text x="44" y="416" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#8A8F98" letter-spacing="1.6">OUTPUT FROM THE APP ITSELF, NOT A MOCK-UP</text>
+</svg>

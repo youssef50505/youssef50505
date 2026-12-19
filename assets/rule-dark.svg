@@ -1,6 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 28" width="1440" height="28" role="img" aria-labelledby="rule-title">
 <title id="rule-title">A hairline index rule with a vermilion playhead travelling along it.</title>
 <rect width="1440" height="28" fill="#0B0D10"/>
+<rect x="0.75" y="0.75" width="1438.5" height="26.5" fill="none" stroke="rgba(242,237,226,0.24)" stroke-width="1.5"/>
 <line x1="0" y1="14" x2="1440" y2="14" stroke="rgba(242,237,226,0.34)" stroke-width="1"/>
 <line x1="0" y1="14" x2="0" y2="8" stroke="rgba(242,237,226,0.34)" stroke-width="1"/>
 <line x1="48" y1="14" x2="48" y2="11" stroke="rgba(242,237,226,0.34)" stroke-width="1"/>
@@ -33,5 +34,5 @@
 <line x1="1344" y1="14" x2="1344" y2="11" stroke="rgba(242,237,226,0.34)" stroke-width="1"/>
 <line x1="1392" y1="14" x2="1392" y2="11" stroke="rgba(242,237,226,0.34)" stroke-width="1"/>
 <line x1="1440" y1="14" x2="1440" y2="8" stroke="rgba(242,237,226,0.34)" stroke-width="1"/>
-<g transform="translate(720 0)"><animateTransform attributeName="transform" type="translate" values="0 0;1400 0;0 0" keyTimes="0;0.5;1" dur="9s" begin="1s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1"/><line x1="0" y1="3" x2="0" y2="25" stroke="#FF5A2E" stroke-width="2"/><rect x="-4" y="10" width="8" height="8" fill="#FF5A2E" transform="rotate(45 0 14)"/></g>
+<g transform="translate(720 0)"><animateTransform attributeName="transform" type="translate" values="0 0;660 0;0 0" keyTimes="0;0.5;1" dur="18s" begin="1s" repeatCount="indefinite" calcMode="spline" keySplines="0.42 0 0.28 1;0.42 0 0.28 1"/><line x1="0" y1="3" x2="0" y2="25" stroke="#FF5A2E" stroke-width="2"/><rect x="-4" y="10" width="8" height="8" fill="#FF5A2E" transform="rotate(45 0 14)"/></g>
 </svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" width="960" height="440" role="img" aria-labelledby="matn-title matn-desc">
+<title id="matn-title">Fig. 05, Matn: four spellings of a word folding into one canonical form.</title>
+<desc id="matn-desc">Each row shows a word as it is actually written, the rule that rewrites it, and the single canonical form it becomes. With animation unavailable all four rows are shown complete.</desc>
+<rect width="960" height="440" fill="#F3EEE3"/>
+<rect x="0.75" y="0.75" width="958.5" height="438.5" fill="none" stroke="rgba(17,20,25,0.26)" stroke-width="1.5"/>
+<rect x="44" y="34" width="9" height="9" fill="#C93410"/>
+<text x="62" y="44" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="15" font-weight="500" fill="#1B35D6" letter-spacing="2.4">FIG. 05 / MATN</text>
+<text x="916" y="44" text-anchor="end" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#5C6068" letter-spacing="1.8">TEN RULES, ONE FORM</text>
+<text x="44" y="92" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#5C6068" letter-spacing="2">RULE</text>
+<text x="470" y="92" text-anchor="end" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#5C6068" letter-spacing="2">AS WRITTEN</text>
+<text x="908" y="92" text-anchor="end" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#5C6068" letter-spacing="2">CANONICAL</text>
+<line x1="44" y1="102" x2="908" y2="102" stroke="rgba(17,20,25,0.34)" stroke-width="1"/>
+<text x="44" y="148" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#5C6068" letter-spacing="1.8">HARAKAT<animate attributeName="fill" values="#5C6068;#5C6068;#C93410;#C93410" keyTimes="0;0.0781;0.1562;1" dur="6.4s" begin="0s" fill="freeze" calcMode="linear"/></text>
+<text x="470" y="148" text-anchor="end" font-family="'IBM Plex Sans Arabic','Noto Naskh Arabic','Noto Sans Arabic','Segoe UI','Geeza Pro',Tahoma,sans-serif" font-size="23" fill="#5C6068">مُحَمَّدٌ</text>
+<g opacity="1"><animate attributeName="opacity" values="0.22;0.22;1;1" keyTimes="0;0.0781;0.1562;1" dur="6.4s" begin="0s" fill="freeze" calcMode="linear"/><line x1="500" y1="140" x2="556" y2="140" stroke="#C93410" stroke-width="1.5"/><path d="M550 135 L557 140 L550 145" fill="none" stroke="#C93410" stroke-width="1.5"/></g>
+<text x="908" y="148" text-anchor="end" font-family="'IBM Plex Sans Arabic','Noto Naskh Arabic','Noto Sans Arabic','Segoe UI','Geeza Pro',Tahoma,sans-serif" font-size="23" fill="#111419">محمد</text>
+<line x1="44" y1="168" x2="908" y2="168" stroke="rgba(17,20,25,0.34)" stroke-width="0.5" opacity="0.5"/>
+<text x="44" y="210" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#5C6068" letter-spacing="1.8">TATWEEL<animate attributeName="fill" values="#5C6068;#5C6068;#C93410;#C93410" keyTimes="0;0.2578;0.3359;1" dur="6.4s" begin="0s" fill="freeze" calcMode="linear"/></text>
+<text x="470" y="210" text-anchor="end" font-family="'IBM Plex Sans Arabic','Noto Naskh Arabic','Noto Sans Arabic','Segoe UI','Geeza Pro',Tahoma,sans-serif" font-size="23" fill="#5C6068">محـــمد</text>
+<g opacity="1"><animate attributeName="opacity" values="0.22;0.22;1;1" keyTimes="0;0.2578;0.3359;1" dur="6.4s" begin="0s" fill="freeze" calcMode="linear"/><line x1="500" y1="202" x2="556" y2="202" stroke="#C93410" stroke-width="1.5"/><path d="M550 197 L557 202 L550 207" fill="none" stroke="#C93410" stroke-width="1.5"/></g>
+<text x="908" y="210" text-anchor="end" font-family="'IBM Plex Sans Arabic','Noto Naskh Arabic','Noto Sans Arabic','Segoe UI','Geeza Pro',Tahoma,sans-serif" font-size="23" fill="#111419">محمد</text>
+<line x1="44" y1="230" x2="908" y2="230" stroke="rgba(17,20,25,0.34)" stroke-width="0.5" opacity="0.5"/>
+<text x="44" y="272" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#5C6068" letter-spacing="1.8">TA MARBUTA<animate attributeName="fill" values="#5C6068;#5C6068;#C93410;#C93410" keyTimes="0;0.4375;0.5156;1" dur="6.4s" begin="0s" fill="freeze" calcMode="linear"/></text>
+<text x="470" y="272" text-anchor="end" font-family="'IBM Plex Sans Arabic','Noto Naskh Arabic','Noto Sans Arabic','Segoe UI','Geeza Pro',Tahoma,sans-serif" font-size="23" fill="#5C6068">مدرسة</text>
+<g opacity="1"><animate attributeName="opacity" values="0.22;0.22;1;1" keyTimes="0;0.4375;0.5156;1" dur="6.4s" begin="0s" fill="freeze" calcMode="linear"/><line x1="500" y1="264" x2="556" y2="264" stroke="#C93410" stroke-width="1.5"/><path d="M550 259 L557 264 L550 269" fill="none" stroke="#C93410" stroke-width="1.5"/></g>
+<text x="908" y="272" text-anchor="end" font-family="'IBM Plex Sans Arabic','Noto Naskh Arabic','Noto Sans Arabic','Segoe UI','Geeza Pro',Tahoma,sans-serif" font-size="23" fill="#111419">مدرسه</text>
+<line x1="44" y1="292" x2="908" y2="292" stroke="rgba(17,20,25,0.34)" stroke-width="0.5" opacity="0.5"/>
+<text x="44" y="334" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#5C6068" letter-spacing="1.8">ALEF SEATS<animate attributeName="fill" values="#5C6068;#5C6068;#C93410;#C93410" keyTimes="0;0.6172;0.6953;1" dur="6.4s" begin="0s" fill="freeze" calcMode="linear"/></text>
+<text x="470" y="334" text-anchor="end" font-family="'IBM Plex Sans Arabic','Noto Naskh Arabic','Noto Sans Arabic','Segoe UI','Geeza Pro',Tahoma,sans-serif" font-size="19" fill="#5C6068">أحمد إبراهيم آدم ٱلله</text>
+<g opacity="1"><animate attributeName="opacity" values="0.22;0.22;1;1" keyTimes="0;0.6172;0.6953;1" dur="6.4s" begin="0s" fill="freeze" calcMode="linear"/><line x1="500" y1="326" x2="556" y2="326" stroke="#C93410" stroke-width="1.5"/><path d="M550 321 L557 326 L550 331" fill="none" stroke="#C93410" stroke-width="1.5"/></g>
+<text x="908" y="334" text-anchor="end" font-family="'IBM Plex Sans Arabic','Noto Naskh Arabic','Noto Sans Arabic','Segoe UI','Geeza Pro',Tahoma,sans-serif" font-size="19" fill="#111419">احمد ابراهيم ادم الله</text>
+<line x1="44" y1="354" x2="908" y2="354" stroke="rgba(17,20,25,0.34)" stroke-width="0.5" opacity="0.5"/>
+<text x="44" y="398" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#5C6068">Ten independent rules, applied in the order the caller chooses. Display keeps the spelling;</text>
+<text x="44" y="418" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#5C6068">the index folds it. Each rule has a test in the suite.</text>
+</svg>

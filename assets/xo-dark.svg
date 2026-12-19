@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" width="960" height="440" role="img" aria-labelledby="xo-title xo-desc">
+<title id="xo-title">Fig. 02, XO: a tic-tac-toe board playing a nine-move drawn game.</title>
+<desc id="xo-desc">Nine moves are placed one after another, alternating a cobalt X and a vermilion O, until the board is full and the result reads DRAW. With animation unavailable the same finished board is shown still.</desc>
+<rect width="960" height="440" fill="#0B0D10"/>
+<rect x="0.75" y="0.75" width="958.5" height="438.5" fill="none" stroke="rgba(242,237,226,0.24)" stroke-width="1.5"/>
+<rect x="44" y="34" width="9" height="9" fill="#FF5A2E"/>
+<text x="62" y="44" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="15" font-weight="500" fill="#738BFF" letter-spacing="2.4">FIG. 02 / XO</text>
+<text x="916" y="44" text-anchor="end" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#9BA2AF" letter-spacing="1.8">ACCESSIBLE TIC-TAC-TOE</text>
+<rect x="78" y="104" width="276" height="276" fill="none" stroke="rgba(242,237,226,0.30)" stroke-width="1.5"/>
+<line x1="170" y1="104" x2="170" y2="380" stroke="rgba(242,237,226,0.30)" stroke-width="1.5"/>
+<line x1="78" y1="196" x2="354" y2="196" stroke="rgba(242,237,226,0.30)" stroke-width="1.5"/>
+<line x1="262" y1="104" x2="262" y2="380" stroke="rgba(242,237,226,0.30)" stroke-width="1.5"/>
+<line x1="78" y1="288" x2="354" y2="288" stroke="rgba(242,237,226,0.30)" stroke-width="1.5"/>
+<g opacity="1"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.0250;0.0542;0.9550;0.9850;1" dur="12.0s" begin="1.2s" repeatCount="indefinite" calcMode="linear"/><path d="M190.0 216.0 L242.0 268.0 M190.0 268.0 L242.0 216.0" fill="none" stroke="#738BFF" stroke-width="5" stroke-linecap="round"/></g>
+<g opacity="1"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.0958;0.1250;0.9550;0.9850;1" dur="12.0s" begin="1.2s" repeatCount="indefinite" calcMode="linear"/><circle cx="124.0" cy="150.0" r="26" fill="none" stroke="#FF5A2E" stroke-width="4.5"/></g>
+<g opacity="1"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.1667;0.1958;0.9550;0.9850;1" dur="12.0s" begin="1.2s" repeatCount="indefinite" calcMode="linear"/><path d="M282.0 308.0 L334.0 360.0 M282.0 360.0 L334.0 308.0" fill="none" stroke="#738BFF" stroke-width="5" stroke-linecap="round"/></g>
+<g opacity="1"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.2375;0.2667;0.9550;0.9850;1" dur="12.0s" begin="1.2s" repeatCount="indefinite" calcMode="linear"/><circle cx="308.0" cy="150.0" r="26" fill="none" stroke="#FF5A2E" stroke-width="4.5"/></g>
+<g opacity="1"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.3083;0.3375;0.9550;0.9850;1" dur="12.0s" begin="1.2s" repeatCount="indefinite" calcMode="linear"/><path d="M98.0 308.0 L150.0 360.0 M98.0 360.0 L150.0 308.0" fill="none" stroke="#738BFF" stroke-width="5" stroke-linecap="round"/></g>
+<g opacity="1"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.3792;0.4083;0.9550;0.9850;1" dur="12.0s" begin="1.2s" repeatCount="indefinite" calcMode="linear"/><circle cx="124.0" cy="242.0" r="26" fill="none" stroke="#FF5A2E" stroke-width="4.5"/></g>
+<g opacity="1"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.4500;0.4792;0.9550;0.9850;1" dur="12.0s" begin="1.2s" repeatCount="indefinite" calcMode="linear"/><path d="M190.0 124.0 L242.0 176.0 M190.0 176.0 L242.0 124.0" fill="none" stroke="#738BFF" stroke-width="5" stroke-linecap="round"/></g>
+<g opacity="1"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.5208;0.5500;0.9550;0.9850;1" dur="12.0s" begin="1.2s" repeatCount="indefinite" calcMode="linear"/><circle cx="216.0" cy="334.0" r="26" fill="none" stroke="#FF5A2E" stroke-width="4.5"/></g>
+<g opacity="1"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.5917;0.6208;0.9550;0.9850;1" dur="12.0s" begin="1.2s" repeatCount="indefinite" calcMode="linear"/><path d="M282.0 216.0 L334.0 268.0 M282.0 268.0 L334.0 216.0" fill="none" stroke="#738BFF" stroke-width="5" stroke-linecap="round"/></g>
+<text x="410" y="136" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#9BA2AF" letter-spacing="2">MOVES</text>
+<text x="410" y="186" font-family="'Space Grotesk','Segoe UI',Helvetica,Arial,sans-serif" font-size="52" font-weight="700" fill="#F2EDE2">9</text>
+<text x="410" y="228" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#9BA2AF" letter-spacing="2">RESULT</text>
+<g opacity="1"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.6333;0.6667;0.9550;0.9850;1" dur="12.0s" begin="1.2s" repeatCount="indefinite" calcMode="linear"/><text x="410" y="278" font-family="'Space Grotesk','Segoe UI',Helvetica,Arial,sans-serif" font-size="52" font-weight="700" fill="#FF5A2E">DRAW</text></g>
+<text x="410" y="322" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#9BA2AF">The computer never loses.</text>
+<text x="410" y="344" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#9BA2AF">A draw is the best result on offer.</text>
+<text x="410" y="366" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#9BA2AF">Playable with a keyboard, in English</text>
+<text x="410" y="388" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#9BA2AF">and Arabic.</text>
+<text x="78" y="412" font-family="'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#9BA2AF" letter-spacing="2">ONE REAL GAME, NINE MOVES, PLAYED BACK</text>
+</svg>

@@ -27,6 +27,8 @@ Contrast tints used only for theme display are defined in `art/build_hero.py` an
 | `assets/hero-dark.png`, `assets/hero-light.png` | 1800×1012 | `art/build_hero.py` + `art/renders/seal-transparent.png` |
 | `assets/contributions-dark.svg`, `assets/contributions-light.svg` | 1440×340 | `scripts/build_contributions.py` |
 | `assets/index-seal.stl` | 2,724 triangles | `art/blender/seal.py` (Blender 5.2) |
+| `assets/xo-dark.svg`, `assets/xo-light.svg` | 960×440 | `art/build_play.py` |
+| `assets/rule-dark.svg`, `assets/rule-light.svg` | 1440×28 | `art/build_play.py` |
 
 ## Rebuild
 
@@ -43,6 +45,9 @@ python scripts/build_contributions.py --out-dir assets
 
 # 3. The two hero art boards: typeset in headless Chrome at 2x and downscaled.
 python art/build_hero.py
+
+# 4. The two moving plates: the XO game and the index rule.
+python art/build_play.py
 ```
 
 Requirements:
@@ -61,3 +66,27 @@ Four directions were developed and compared before any asset was drawn:
 2. **Neo-brutalist ledger** — raw lines, stacked tables, monochrome, no imagery. Rejected: strong typography, but no place for the genuine 3D work, the 3D-interactive side, or a personal accent.
 3. **Terminal / CRT index** — phosphor green or amber on black, scanlines, all-monospace. Rejected: cyberpunk cliché, weak light-mode translation, and it would flatten the work into one aesthetic.
 4. **The Cairo Index (selected)** — ink and paper grounds, cobalt structure, vermilion signal, one mint spark; bilingual Arabic-first editorial typography; a real 3D khatam seal; a data-driven contribution weave. It is specific to Youssef's context (Cairo, Arabic-first software, Islamic geometry), survives both GitHub themes, and lets the 3D work be an actual object rather than a filter.
+
+## Revision — editorial pass (18 December 2026)
+
+The palette, the type, the seal and the weave are unchanged in this pass. What changed is the page built around them:
+
+- **Section order** is now `00 Now` → `01 Selected work` → `02 The shelf` → `03 Contribution weave` → `04 Toolkit` → `05 How I work` → `06 Off the clock` → `07 Colophon`. `00 Now` is new: what is being built, which of it is team work, and what is still open inside it.
+- **Selected work** uses one micro-format for all four projects: the problem, what the app does, the engineering worth looking at, the stack, the links. The same shape four times is easier to scan than four paragraphs of different shapes.
+- **The shelf** and **Toolkit** replaced the two wide tables. A five-column table scrolls sideways on a phone and repeated every project's stack a second time; one-line entries and six grouped rows read at any width.
+- **Claims were re-read at the source.** Every link was checked with an HTTP request, and every stack line and test count came from the project's own README, not from memory. Nothing is in the profile that a repository does not show.
+- **No plate was regenerated**, so `assets/` is untouched here. The README was rendered in both themes at 1280 px and 390 px before it was committed.
+
+## Motion
+
+Three things on the profile move, and all three are SMIL inside an SVG file. GitHub runs no JavaScript in a README and strips most inline CSS, but an SVG served through an `<img>` tag still animates, so this is the only way to add motion that survives GitHub's rendering.
+
+| Plate | What moves | Timing |
+| :--- | :--- | :--- |
+| `assets/xo-*.svg` | Nine marks land one after another, a drawn game, then clear and replay | 12 s loop, marks at 0.3 s intervals from 0.30 s to 7.10 s, `DRAW` at 7.60 s, clear at 11.5 s |
+| `assets/rule-*.svg` | A vermilion playhead travels the hairline and returns | 9 s loop, eased both ways |
+| `assets/contributions-*.svg` | The weave reveals left to right once, then holds | 2.4 s one-shot, emitted by `scripts/build_contributions.py` |
+
+**Degradation.** Every plate is authored so its finished state is the attribute default: the XO board's marks are `opacity="1"` with the fade animation layered on top, the rule's playhead is translated to the centre, and the reveal rect is authored at full width. A renderer that ignores SMIL, or an image that fails to load, therefore leaves the finished plate on the page instead of an empty frame. The README text also states the result of the game, so nothing important lives only in the motion.
+
+**The XO game is a real game.** The nine moves were chosen by hand and checked for a legal draw: no line forms before the board fills. It is the same game as [`xo-game`](https://github.com/youssef50505/xo-game), which is keyboard-playable, in English and Arabic, and whose opponent never loses.

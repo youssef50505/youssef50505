@@ -268,9 +268,7 @@ TAFQEET_LINES = [
     "فقط ألف ومائتان وخمسون جنيهاً مصرياً",
     "وخمسة وسبعون قرشاً لا غير",
 ]
-TAF_LOOP = 22.0
-TAF_HOLD_END = 19.4
-TAF_FADE = 0.9
+TAF_TOTAL = 8.6      # one shot: the words are written once and stay
 
 
 def _arabic_width(text: str, size: float) -> float:
@@ -326,28 +324,28 @@ def tafqeet_svg(theme: str) -> str:
         start = t0 + i * 2.9
         dur = 2.5
         left = right - wid
-        kt = (f"0;{start/TAF_LOOP:.4f};{(start+dur)/TAF_LOOP:.4f};"
-              f"{TAF_HOLD_END/TAF_LOOP:.4f};{(TAF_HOLD_END+TAF_FADE)/TAF_LOOP:.4f};1")
+        kt = f"0;{start/TAF_TOTAL:.4f};{(start+dur)/TAF_TOTAL:.4f};1"
         out.append(f'<clipPath id="tf{i}"><rect x="{left:.0f}" y="{y-34}" width="{wid:.0f}" '
                    'height="46">'
-                   f'<animate attributeName="width" values="0;0;{wid:.0f};{wid:.0f};0;0" '
-                   f'keyTimes="{kt}" dur="{TAF_LOOP}s" begin="0s" repeatCount="indefinite" '
+                   f'<animate attributeName="width" values="0;0;{wid:.0f};{wid:.0f}" '
+                   f'keyTimes="{kt}" dur="{TAF_TOTAL}s" begin="0s" fill="freeze" '
                    'calcMode="linear"/>'
-                   f'<animate attributeName="x" values="{right};{right};{left:.0f};{left:.0f};'
-                   f'{right};{right}" keyTimes="{kt}" dur="{TAF_LOOP}s" begin="0s" '
-                   'repeatCount="indefinite" calcMode="linear"/></rect></clipPath>')
+                   f'<animate attributeName="x" values="{right};{right};{left:.0f};{left:.0f}" '
+                   f'keyTimes="{kt}" dur="{TAF_TOTAL}s" begin="0s" fill="freeze" '
+                   'calcMode="linear"/></rect></clipPath>')
         out.append(f'<g clip-path="url(#tf{i})">'
                    f'<text x="{right}" y="{y}" text-anchor="end" font-family="{ARABIC}" '
                    f'font-size="{size}" fill="{p["fg"]}">{line}</text></g>')
         # The nib: a thin vermilion rule that travels with the writing edge.
         ny = y - 26
+        kt_nib = (f"0;{start/TAF_TOTAL:.4f};{(start+dur)/TAF_TOTAL:.4f};"
+                  f"{(start+dur+0.4)/TAF_TOTAL:.4f};1")
         out.append(f'<g opacity="0">'
-                   f'<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="{kt}" '
-                   f'dur="{TAF_LOOP}s" begin="0s" repeatCount="indefinite" calcMode="linear"/>'
+                   f'<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="{kt_nib}" '
+                   f'dur="{TAF_TOTAL}s" begin="0s" fill="freeze" calcMode="linear"/>'
                    '<animateTransform attributeName="transform" type="translate" '
-                   f'values="{right} {ny};{right} {ny};{left:.0f} {ny};{left:.0f} {ny};'
-                   f'{right} {ny};{right} {ny}" '
-                   f'keyTimes="{kt}" dur="{TAF_LOOP}s" begin="0s" repeatCount="indefinite" '
+                   f'values="{right} {ny};{right} {ny};{left:.0f} {ny};{left:.0f} {ny}" '
+                   f'keyTimes="{kt}" dur="{TAF_TOTAL}s" begin="0s" fill="freeze" '
                    'calcMode="linear"/>'
                    f'<line x1="0" y1="0" x2="0" y2="36" stroke="{p["vermilion"]}" '
                    'stroke-width="2"/></g>')
@@ -378,9 +376,8 @@ MATN_ROWS = [
     ("TA MARBUTA", "مدرسة", "مدرسه"),
     ("ALEF SEATS", "أحمد إبراهيم آدم ٱلله", "احمد ابراهيم ادم الله"),
 ]
-MATN_LOOP = 22.0
+MATN_TOTAL = 6.4
 MATN_STEP = 1.15
-MATN_FADE = 19.0
 
 
 def matn_svg(theme: str) -> str:
@@ -406,27 +403,27 @@ def matn_svg(theme: str) -> str:
 
     for i, (rule, raw, canon) in enumerate(MATN_ROWS):
         y = 148 + i * 62
-        t = 0.6 + i * MATN_STEP
+        t = 0.5 + i * MATN_STEP
         size = 19 if len(raw) > 14 else 23
-        kt = (f"0;{t/MATN_LOOP:.4f};{(t+0.45)/MATN_LOOP:.4f};"
-              f"{MATN_FADE/MATN_LOOP:.4f};{(MATN_FADE+0.8)/MATN_LOOP:.4f};1")
+        kt = f"0;{t/MATN_TOTAL:.4f};{(t+0.5)/MATN_TOTAL:.4f};1"
         out.append(f'<text x="44" y="{y}" font-family="{MONO}" font-size="11" fill="{p["muted"]}" '
-                   f'letter-spacing="1.8">{rule}</text>')
+                   f'letter-spacing="1.8">{rule}'
+                   f'<animate attributeName="fill" values="{p["muted"]};{p["muted"]};'
+                   f'{p["vermilion"]};{p["vermilion"]}" keyTimes="{kt}" '
+                   f'dur="{MATN_TOTAL}s" begin="0s" fill="freeze" calcMode="linear"/></text>')
         out.append(f'<text x="470" y="{y}" text-anchor="end" font-family="{ARABIC}" '
                    f'font-size="{size}" fill="{p["muted"]}">{raw}</text>')
-        # The arrow draws itself, then the canonical form fades in after it.
-        out.append(f'<g opacity="1"><animate attributeName="opacity" values="0.25;0.25;1;1;0.25;0.25" '
-                   f'keyTimes="{kt}" dur="{MATN_LOOP}s" begin="0s" repeatCount="indefinite" '
+        # The canonical form is always on the page: the motion is the arrow
+        # lighting and the rule's own name turning vermilion, one row at a time.
+        out.append(f'<g opacity="1"><animate attributeName="opacity" values="0.22;0.22;1;1" '
+                   f'keyTimes="{kt}" dur="{MATN_TOTAL}s" begin="0s" fill="freeze" '
                    'calcMode="linear"/>'
                    f'<line x1="500" y1="{y-8}" x2="556" y2="{y-8}" stroke="{p["vermilion"]}" '
                    'stroke-width="1.5"/>'
                    f'<path d="M550 {y-13} L557 {y-8} L550 {y-3}" fill="none" '
                    f'stroke="{p["vermilion"]}" stroke-width="1.5"/></g>')
-        out.append(f'<g opacity="1"><animate attributeName="opacity" values="0;0;1;1;0;0" '
-                   f'keyTimes="{kt}" dur="{MATN_LOOP}s" begin="0s" repeatCount="indefinite" '
-                   'calcMode="linear"/>'
-                   f'<text x="908" y="{y}" text-anchor="end" font-family="{ARABIC}" '
-                   f'font-size="{size}" fill="{p["fg"]}">{canon}</text></g>')
+        out.append(f'<text x="908" y="{y}" text-anchor="end" font-family="{ARABIC}" '
+                   f'font-size="{size}" fill="{p["fg"]}">{canon}</text>')
         out.append(f'<line x1="44" y1="{y+20}" x2="908" y2="{y+20}" stroke="{p["tick"]}" '
                    'stroke-width="0.5" opacity="0.5"/>')
 
@@ -454,9 +451,8 @@ QUIZ_OPTS = [
     ("C", "To mark a class as a configuration class."),
     ("D", "All of the above."),
 ]
-QUIZ_LOOP = 22.0
-QUIZ_ANSWER = 6.2
-QUIZ_FADE = 19.4
+QUIZ_TOTAL = 7.4      # one shot: the question is answered once and stays
+QUIZ_ANSWER = 5.4
 
 
 def quiz_svg(theme: str) -> str:
@@ -483,11 +479,10 @@ def quiz_svg(theme: str) -> str:
     for i, (letter, text) in enumerate(QUIZ_OPTS):
         y = 206 + i * 32
         t = 1.0 + i * 0.45
-        kt = (f"0;{t/QUIZ_LOOP:.4f};{(t+0.5)/QUIZ_LOOP:.4f};"
-              f"{QUIZ_FADE/QUIZ_LOOP:.4f};{(QUIZ_FADE+0.8)/QUIZ_LOOP:.4f};1")
+        kt = f"0;{t/QUIZ_TOTAL:.4f};{(t+0.5)/QUIZ_TOTAL:.4f};1"
         correct = letter == "D"
         out.append(f'<g opacity="1"><animate attributeName="opacity" values="0;0;1;1;0;0" '
-                   f'keyTimes="{kt}" dur="{QUIZ_LOOP}s" begin="0s" repeatCount="indefinite" '
+                   f'keyTimes="{kt}" dur="{QUIZ_TOTAL}s" begin="0s" fill="freeze" '
                    'calcMode="linear"/>'
                    f'<text x="44" y="{y}" font-family="{MONO}" font-size="13" '
                    f'fill="{p["mint"] if correct else p["muted"]}">{letter}</text>'
@@ -495,14 +490,13 @@ def quiz_svg(theme: str) -> str:
                    f'fill="{p["fg"] if correct else p["muted"]}">{text}</text></g>')
 
     # The mark: a mint rule down the left of the correct option, drawn after it.
-    kt_a = (f"0;{QUIZ_ANSWER/QUIZ_LOOP:.4f};{(QUIZ_ANSWER+0.6)/QUIZ_LOOP:.4f};"
-            f"{QUIZ_FADE/QUIZ_LOOP:.4f};{(QUIZ_FADE+0.8)/QUIZ_LOOP:.4f};1")
-    out.append(f'<g opacity="1"><animate attributeName="opacity" values="0;0;1;1;0;0" '
-               f'keyTimes="{kt_a}" dur="{QUIZ_LOOP}s" begin="0s" repeatCount="indefinite" '
+    kt_a = f"0;{QUIZ_ANSWER/QUIZ_TOTAL:.4f};{(QUIZ_ANSWER+0.6)/QUIZ_TOTAL:.4f};1"
+    out.append(f'<g opacity="1"><animate attributeName="opacity" values="0;0;1;1" '
+               f'keyTimes="{kt_a}" dur="{QUIZ_TOTAL}s" begin="0s" fill="freeze" '
                'calcMode="linear"/>'
                f'<rect x="30" y="{206 + 3*32 - 15}" width="3" height="20" fill="{p["mint"]}"/></g>')
-    out.append(f'<g opacity="1"><animate attributeName="opacity" values="0;0;1;1;0;0" '
-               f'keyTimes="{kt_a}" dur="{QUIZ_LOOP}s" begin="0s" repeatCount="indefinite" '
+    out.append(f'<g opacity="1"><animate attributeName="opacity" values="0;0;1;1" '
+               f'keyTimes="{kt_a}" dur="{QUIZ_TOTAL}s" begin="0s" fill="freeze" '
                'calcMode="linear"/>'
                f'<text x="44" y="352" font-family="{MONO}" font-size="11" fill="{p["muted"]}" '
                'letter-spacing="1.8">ANSWER</text>'

@@ -97,16 +97,18 @@ Seven plates move, and every one of them is SMIL inside an SVG file. GitHub runs
 
 | Plate | What moves | Timing |
 | :--- | :--- | :--- |
-| `assets/typed-*.svg` | The hero line is written a letter at a time by a clip that opens across it | One shot, ~5.3 s, then frozen. It does not repeat |
+| `assets/typed-*.svg` | The hero line is written a letter at a time by a clip that opens across it | One shot, ~5.3 s, then frozen |
 | `assets/rule-*.svg` | A vermilion playhead travels the hairline and returns | 18 s loop, eased both ways, over a span shorter than the plate |
 | `assets/xo-*.svg` | Nine marks land one after another, a drawn game, then clear and replay | 19 s loop, marks 1.25 s apart from 1.4 s to 11.4 s, `DRAW` at 12.4 s, hold to 16.6 s, clear |
-| `assets/tafqeet-*.svg` | The Arabic words are written right to left, a vermilion nib at the leading edge | 22 s loop, line one 1.2–3.7 s, line two 4.1–6.6 s, hold, then clear |
-| `assets/matn-*.svg` | Each row's arrow lights, then its canonical form appears, one row at a time | 22 s loop, rows 1.15 s apart from 0.6 s, hold, then clear |
-| `assets/quiz-*.svg` | The four options appear, the correct one takes a mint rule, then the answer and the Arabic explanation | 22 s loop, options from 1 s, answer at 6.2 s, hold, then clear |
+| `assets/tafqeet-*.svg` | The Arabic words are written right to left, a vermilion nib at the leading edge | One shot, 8.6 s: line one 1.2–3.7 s, line two 4.1–6.6 s, then it holds |
+| `assets/matn-*.svg` | Row by row: the arrow lights and the rule's name turns vermilion | One shot, 6.4 s, rows 1.15 s apart from 0.5 s, then it holds |
+| `assets/quiz-*.svg` | The four options appear, the correct one takes a mint rule, then the answer and the Arabic explanation | One shot, 7.4 s: options from 1 s, answer at 5.4 s, then it holds |
 | `assets/contributions-*.svg` | The weave reveals left to right once, then holds | 2.4 s one-shot, emitted by `scripts/build_contributions.py` |
+
+Only two plates loop: the index rule (a hairline, no text) and the XO game (a replay is the point). Everything that carries a sentence plays once and then holds still.
 
 **Degradation.** Every plate is authored so its finished state is the attribute default: the XO board's marks are `opacity="1"` with the fade animation layered on top, the rule's playhead is translated to the centre, the typed line's clip is authored at its full width, and the text on every plate is in the markup rather than drawn by the animation. A renderer that ignores SMIL, or an image that fails to load, therefore leaves the finished plate on the page instead of an empty frame. The README text also states the result of the game and the content of each plate, so nothing important lives only in the motion.
 
-**Why the slow timings.** The page is meant to be read. Nothing loops faster than 18 seconds, no plate holds a mark for less than a second, and the two plates at the top of the page (the typed line and the rule) either stop or move slowly enough that they never compete with the paragraph beside them.
+**Why the slow timings.** The page is meant to be read. Nothing loops faster than 18 seconds, no mark is held for less than a second, and no plate that carries a sentence ever hides it again: the Tafqeet words, the Matn rows and the quiz answer are written once and stay written. The two plates that do loop sit at the top of the page and in the Play section, where a slow return is part of the plate rather than a distraction from a paragraph.
 
 **The XO game is a real game.** The nine moves were chosen by hand and checked for a legal draw: no line forms before the board fills. It is the same game as [`xo-game`](https://github.com/youssef50505/xo-game), which is keyboard-playable, in English and Arabic, and whose opponent never loses.

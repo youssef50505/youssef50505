@@ -17,11 +17,12 @@ main{max-width:720px;margin:auto;padding:32px 20px}h1{font-size:clamp(36px,8vw,6
 <div id="game"></div><p class="status" id="status" aria-live="polite"></p>
 <button id="reset">Restart</button>
 </section>
-<footer><a href="https://github.com/youssef50505">GitHub profile</a> · Built with HTML, CSS and JavaScript</footer>
+<footer><a href="./studio/">3D portfolio studio</a> · <a href="https://github.com/youssef50505">GitHub profile</a> · Built with HTML, CSS and JavaScript</footer>
 </main>
 <script>
 const $=id=>document.getElementById(id);
 const games=['Tic-tac-toe','Memory','Reaction'];
+const gameHashes=['tic-tac-toe','memory','reaction'];
 let current=0,timer=null,locked=false;
 function shuffle(a){for(let i=a.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
 function setStatus(s){$('status').textContent=s}
@@ -38,8 +39,8 @@ function xo(){
  let cells=Array(9).fill(''),turn='X',done=false,b=board(3);
  const lines=[[0,1,2],[3,4,5],[6,7,8],[0,3,6],[1,4,7],[2,5,8],[0,4,8],[2,4,6]];
  for(let i=0;i<9;i++){let t=tile(b,'',el=>{
-  if(done||cells[i])return;cells[i]=turn;el.textContent=turn;el.style.color=turn==='X'?'#62e2cc':'#f9bd61';
-  if(lines.some(l=>l.every(k=>cells[k]===turn))){done=true;setStatus(turn+' wins!');return}
+  if(done||cells[i])return;cells[i]=turn;el.textContent=turn;el.disabled=true;el.setAttribute('aria-label','Square '+(i+1)+', '+turn);el.style.color=turn==='X'?'#62e2cc':'#f9bd61';
+  if(lines.some(l=>l.every(k=>cells[k]===turn))){done=true;[...b.children].forEach(t=>t.disabled=true);setStatus(turn+' wins!');return}
   if(cells.every(Boolean)){done=true;setStatus('Draw.');return}
   turn=turn==='X'?'O':'X';setStatus(turn+' to play');
  });t.setAttribute('aria-label','Square '+(i+1))}
@@ -67,7 +68,9 @@ function reaction(){
   else{let ms=Math.round(performance.now()-when);state='idle';el.textContent='Play again';el.className='reaction';setStatus(ms+' ms')}
  });t.className='reaction';
 }
-games.forEach((g,i)=>tile($('tabs'),g,()=>start(i)));
-$('reset').onclick=()=>start(current);start(0);
+games.forEach((g,i)=>tile($('tabs'),g,()=>{if(location.hash==='#'+gameHashes[i])start(i);else location.hash=gameHashes[i]}));
+function syncGame(){let i=gameHashes.indexOf(location.hash.slice(1));start(i<0?0:i)}
+window.addEventListener('hashchange',syncGame);
+$('reset').onclick=()=>start(current);syncGame();
 </script>
 </html>

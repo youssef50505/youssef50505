@@ -16,7 +16,7 @@ Open the URL printed by Vite. Drag a sculpture to rotate it, or focus it and use
 
 ## Update content and publish
 
-Edit `content/projects.json` for project names, links, descriptions, stacks and featured stories. Run these commands from the repository root.
+Edit `content/projects.json` for project names, links, descriptions, stacks and featured stories. Edit `content/chapters.json` for the 25 chapters and `studio/index.template.html` for the page shell. Run these commands from the repository root.
 
 ```sh
 python art/build_motion.py
@@ -38,4 +38,4 @@ npx playwright install chromium
 npm run test:e2e
 ```
 
-Browser tests cover project selection, share links, keyboard controls, search, responsive widths, reduced motion and the SVG fallback. The GitHub Actions check also verifies that committed generated files are current.
+Browser tests cover all 25 chapter links, each 3D study, keyboard controls, search, responsive widths, reduced motion, the SVG fallback, no-JavaScript content and all three arcade games. The GitHub Actions check also verifies that committed generated files are current.

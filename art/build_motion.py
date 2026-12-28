@@ -59,6 +59,16 @@ def tube(r,t,z,c):
         return ((r+t*cos(b))*cos(a),(r+t*cos(b))*sin(a),z+t*sin(b))
     return [([p(i,j),p(i+1,j),p(i+1,j+1),p(i,j+1)],c) for i in range(64) for j in range(8)]
 
+def disc(radius, z, depth, color):
+    def p(i, height):
+        a=2*pi*i/48
+        return (radius*cos(a), radius*sin(a), height)
+    sides=[([p(i,z),p(i+1,z),p(i+1,z+depth),p(i,z+depth)],color) for i in range(48)]
+    return sides + [([p(i,z+depth) for i in range(48)],color)]
+
+def shifted(faces, x, y, z):
+    return [([(a+x,b+y,c+z) for a,b,c in poly],color) for poly,color in faces]
+
 ORANGE=(224,79,43); GOLD=(246,158,81); INK=(55,61,70); BLUE=(66,85,190); PAPER=(239,203,153)
 def model(name):
     if name=="ribbon": return ribbon()
@@ -73,6 +83,29 @@ def model(name):
         return sum((box(-.65,y,z,1.3,.10,.09,c) for y,z,c in [(-.55,0,BLUE),(-.25,.02,ORANGE),(.05,.04,GOLD),(.35,.06,INK)]),[])
     if name=="sign":
         return box(-.4,-.15,-.12,.8,.74,.24,BLUE)+sum((box(x,-.75+abs(x)*.35,-.10,.15,.65,.20,ORANGE) for x in [-.4,-.2,0,.2]),[])+box(-.68,-.12,-.10,.3,.38,.2,GOLD)
+    if name=="masroufi":
+        return sum((shifted(disc(.42,-.42+i*.15,.12,c),-.35,0,0)
+                    for i,c in enumerate([BLUE,ORANGE,GOLD,PAPER,GOLD])),[]) + shifted(tube(.31,.025,.34,ORANGE),-.35,0,0) + shifted(disc(.34,-.26,.13,GOLD),.47,-.32,0)
+    if name=="sfas":
+        return (box(-.72,-.58,-.28,1.44,1.16,.16,BLUE)
+                + sum((box(x,-.4,-.1,.19,.8,.38,GOLD) for x in [-.52,-.1,.32]),[])
+                + box(-.8,.4,-.12,1.6,.18,.42,ORANGE))
+    if name=="moneymate":
+        return (box(-.8,-.65,-.26,1.6,.15,.35,BLUE)
+                + sum((box(x,-.5,-.22,.32,h,.29,c) for x,h,c in
+                       [(-.64,.42,GOLD),(-.18,.73,ORANGE),(.28,1.08,BLUE)]),[]))
+    if name=="skyelite":
+        wing=[([(-.95,-.36,0),(.62,.16,.15),(.92,.56,.03),(-.52,.03,-.04)],ORANGE),
+              ([(-.95,-.36,0),(-.52,.03,-.04),(.92,.56,.03),(.53,.04,-.10)],GOLD)]
+        return wing+box(-.48,-.11,-.12,.94,.12,.14,BLUE)
+    if name=="medcore":
+        return (box(-.66,-.68,-.25,1.32,1.36,.32,BLUE)
+                + box(-.16,-.48,.08,.32,.96,.12,ORANGE)
+                + box(-.48,-.16,.09,.96,.32,.12,GOLD))
+    if name=="rx-reader":
+        return (sum((box(-.57+i*.07,-.68+i*.06,-.28+i*.13,1.02,1.28,.10,c)
+                     for i,c in enumerate([BLUE,GOLD,PAPER])),[])
+                + sum((box(-.35,y,.12,.65,.06,.025,ORANGE) for y in [-.34,-.10,.14,.38]),[]))
     return box(-.56,-.78,-.12,1.12,1.56,.18,PAPER)+sum((box(-.38,y,.07,.76,.06,.04,ORANGE) for y in [-.48,-.2,.08,.36]),[])
 
 def render(name,theme):
@@ -114,7 +147,8 @@ def collection(names,theme):
     return f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-label="Project sculptures">'+"".join(panels)+"</svg>"
 
 for theme in ("light","dark"):
-    for name in ("ribbon","pharmacore","orbitx","fahmak","opticore","matn","sign","tafqeet"):
+    for name in ("ribbon","pharmacore","orbitx","fahmak","opticore","matn","sign","tafqeet",
+                 "masroufi","sfas","moneymate","skyelite","medcore","rx-reader"):
         (OUT/f"{name}-{theme}.svg").write_text(render(name,theme),encoding="utf-8")
     for name,items in [("learning-fibre",["fahmak","opticore"]),("arabic-ai",["matn","sign","tafqeet"])]:
         (OUT/f"{name}-{theme}.svg").write_text(collection(items,theme),encoding="utf-8")

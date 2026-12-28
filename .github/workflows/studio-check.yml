@@ -10,6 +10,7 @@ on:
       - 'assets/motion/**'
       - 'studio/**'
       - 'docs/studio/**'
+      - 'docs/index.html'
       - '.github/workflows/studio-check.yml'
   pull_request:
     paths:
@@ -19,6 +20,7 @@ on:
       - 'assets/motion/**'
       - 'studio/**'
       - 'docs/studio/**'
+      - 'docs/index.html'
       - '.github/workflows/studio-check.yml'
   workflow_dispatch:
 
@@ -58,5 +60,5 @@ jobs:
           npm run test:e2e
       - name: Verify committed output is current
         run: |
-          git diff --exit-code -- README.md assets/motion docs/studio
+          git diff --exit-code -- README.md studio/index.html assets/motion docs/studio
           test -z "$(git status --porcelain --untracked-files=all -- assets/motion docs/studio)"

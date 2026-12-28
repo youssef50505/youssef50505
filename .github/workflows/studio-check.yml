@@ -1,0 +1,62 @@
+name: Check portfolio and studio
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'README.md'
+      - 'content/**'
+      - 'art/**'
+      - 'assets/motion/**'
+      - 'studio/**'
+      - 'docs/studio/**'
+      - '.github/workflows/studio-check.yml'
+  pull_request:
+    paths:
+      - 'README.md'
+      - 'content/**'
+      - 'art/**'
+      - 'assets/motion/**'
+      - 'studio/**'
+      - 'docs/studio/**'
+      - '.github/workflows/studio-check.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: studio/package-lock.json
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check content and illustrations
+        run: |
+          python art/build_readme.py --check
+          python art/build_motion.py
+      - name: Install dependencies
+        working-directory: studio
+        run: npm ci
+      - name: Test and build
+        working-directory: studio
+        run: |
+          npm test
+          npm run build
+      - name: Check browser behavior
+        working-directory: studio
+        run: |
+          npx playwright install --with-deps chromium
+          npm run test:e2e
+      - name: Verify committed output is current
+        run: |
+          git diff --exit-code -- README.md assets/motion docs/studio
+          test -z "$(git status --porcelain --untracked-files=all -- assets/motion docs/studio)"

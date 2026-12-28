@@ -2,3 +2,6 @@ art/.fonts/
 art/build/
 __pycache__/
 *.pyc
+studio/node_modules/
+studio/playwright-report/
+studio/test-results/

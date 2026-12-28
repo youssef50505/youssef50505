@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Youssef Hassan’s interactive portfolio of Arabic-first software, web, mobile and 3D projects.">
+  <meta name="theme-color" content="#f2ede3">
+  <title>Youssef Hassan — Software in Motion</title>
+  <link rel="icon" type="image/svg+xml" href="./mark.svg">
+</head>
+<body>
+  <a class="skip" href="#work">Skip to selected work</a>
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="Youssef Hassan, home">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M3 5h9l8 13L28 5h9L24 24v11h-8V24z" fill="currentColor"/><path d="M3 35h9" stroke="currentColor" stroke-width="3"/></svg>
+      <span>Youssef Hassan</span>
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="#work">Work</a>
+      <a href="#directory">Directory</a>
+      <a href="../">Arcade <span aria-hidden="true">↗</span></a>
+    </nav>
+    <a class="contact-link" href="mailto:yhsn50505@gmail.com">Get in touch <span aria-hidden="true">↗</span></a>
+  </header>
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <h1 id="hero-title">Software in <em>motion.</em></h1>
+        <p class="hero-intro">Full-stack developer building Arabic‑first software across web, mobile and 3D.</p>
+        <p class="location"><span class="location-dot" aria-hidden="true"></span> Cairo, Egypt <span aria-hidden="true">/</span> NTG trainee</p>
+        <a class="primary" href="#work">Explore selected work <span aria-hidden="true">↓</span></a>
+      </div>
+      <figure class="stage hero-stage">
+        <div class="scene" id="hero-scene">
+          <picture class="poster"><source media="(prefers-color-scheme: dark)" id="hero-dark" srcset="../assets/motion/ribbon-dark.svg"><img id="hero-poster" src="../assets/motion/ribbon-light.svg" alt="A folded, flowing ribbon sculpture"></picture>
+          <div class="canvas-host" aria-hidden="true"></div>
+        </div>
+        <figcaption>
+          <span>Ribbon study <span class="caption-sep">/</span> drag to rotate</span>
+          <div class="scene-controls" aria-label="Ribbon controls">
+            <button type="button" data-action="play" aria-pressed="false">Pause</button>
+            <button type="button" data-action="reset">Reset view</button>
+          </div>
+        </figcaption>
+      </figure>
+    </section>
+    <section class="work-section" id="work" aria-labelledby="work-title">
+      <div class="section-heading">
+        <h2 id="work-title">Selected work</h2>
+        <p>Four projects, explored in 3D.</p>
+      </div>
+      <div class="project-tabs" role="tablist" aria-label="Select a project"></div>
+      <div class="work-display" id="project-panel" role="tabpanel" tabindex="0">
+       <div class="work-layout">
+        <figure class="stage project-stage">
+          <div class="scene" id="project-scene">
+            <picture class="poster"><source media="(prefers-color-scheme: dark)" id="project-dark" srcset="../assets/motion/pharmacore-dark.svg"><img id="project-poster" src="../assets/motion/pharmacore-light.svg" alt="PharmaCore sculpture"></picture>
+            <div class="canvas-host" aria-hidden="true"></div>
+          </div>
+          <figcaption>
+            <span id="model-caption">Project sculpture</span>
+            <div class="scene-controls" aria-label="Project sculpture controls">
+              <button type="button" data-action="play" aria-pressed="false">Pause</button>
+              <button type="button" data-action="reset">Reset view</button>
+            </div>
+          </figcaption>
+        </figure>
+        <article class="project-story" aria-live="polite"></article>
+       </div>
+      </div>
+    </section>
+    <section class="directory-section" id="directory" aria-labelledby="directory-title">
+      <div class="section-heading">
+        <h2 id="directory-title">Project directory</h2>
+        <p>Applications, experiments and learning resources.</p>
+      </div>
+      <div class="directory-filters">
+        <label for="search">Search projects</label>
+        <input id="search" type="search" placeholder="Search by name or technology">
+        <label for="category">Category</label>
+        <select id="category"><option value="">All categories</option></select>
+      </div>
+      <p id="result-count" class="result-count" aria-live="polite"></p>
+      <div id="directory-list" class="directory-list"></div>
+    </section>
+    <noscript><p class="noscript">The interactive scenes require JavaScript. <a href="https://github.com/youssef50505">Browse the GitHub profile and project directory</a>.</p></noscript>
+  </main>
+  <footer>
+    <div><strong>Youssef Hassan</strong><p>Cairo, Egypt</p></div>
+    <div class="footer-links"><a href="https://github.com/youssef50505">GitHub ↗</a><a href="https://www.linkedin.com/in/youssef-hassan-ymas-8a41a7358">LinkedIn ↗</a><a href="mailto:yhsn50505@gmail.com">Email ↗</a></div>
+    <p class="build-note">Studio built with TypeScript, Three.js, WebGPU / WebGL 2 and TSL.</p>
+  </footer>
+  <script type="module" src="./src/main.ts"></script>
+</body>
+</html>

@@ -1,0 +1,75 @@
+[
+  {
+    "slug": "pharmacore", "title": "PharmaCore", "repo": "PharmaCore",
+    "category": "Platforms", "featured": true, "model": "pharmacy",
+    "summary": "A pharmacy operating system for Egyptian counters, from point of sale to expiry-aware stock.",
+    "stack": ["FastAPI", "React", "PostgreSQL", "Electron"],
+    "story": {
+      "problem": "A pharmacy needs to track batches, expiry dates and sales across counters.",
+      "solution": "A web and Windows desktop ERP covering sales, purchasing, inventory and branches.",
+      "decision": "Local SQLite supports a single counter. PostgreSQL supports a shared LAN setup."
+    }
+  },
+  {
+    "slug": "orbitx", "title": "ORBITX · Mars Sentinel", "repo": "ORBITX-NASA-SPACE-APP",
+    "category": "3D & AI", "featured": true, "model": "mars",
+    "summary": "A team-built Mars simulation for NASA Space Apps, spanning terrain and rover experiences.",
+    "stack": ["WebGL", "Unity", "Unreal"],
+    "story": {
+      "problem": "How can a team explore the terrain and constraints of a Martian environment?",
+      "solution": "A set of simulation modules sharing a Mars terrain model, including a web digital twin.",
+      "decision": "The team used multiple engines for different simulation views."
+    }
+  },
+  {
+    "slug": "fahmak", "title": "Fahmak 3alena", "repo": "Fahmak_3alena",
+    "category": "Platforms", "featured": true, "model": "learning",
+    "summary": "An Arabic learning platform with adaptive quizzes, study assistance and live tutoring.",
+    "stack": ["Spring Boot", "Angular", "PostgreSQL", "Redis"],
+    "story": {
+      "problem": "Learners need a place to practise, get feedback and meet tutors.",
+      "solution": "An in-progress platform combining courses, quizzes, an AI study assistant and tutoring rooms.",
+      "decision": "A modular Spring Boot backend keeps related learning features together."
+    }
+  },
+  {
+    "slug": "opticore", "title": "OptiCore 3D", "repo": "opticore3d",
+    "category": "3D & AI", "featured": true, "model": "fiber",
+    "summary": "A bilingual 3D explorer for the layers inside optical fibre and cable.",
+    "stack": ["Three.js", "TypeScript", "Blender"], "liveUrl": "https://opticore3d.vercel.app/",
+    "story": {
+      "problem": "The layers inside a cable are hard to understand from a flat diagram.",
+      "solution": "An interactive Arabic and English explorer with an exploded view of the cable.",
+      "decision": "A WebGL scene lets readers inspect individual layers in context."
+    }
+  },
+  { "slug": "matn", "title": "Matn · متن", "repo": "matn", "category": "Tools & learning", "summary": "Arabic text normalization and search with offsets back to the source text.", "stack": ["Java", "Spring Boot", "Docker"] },
+  { "slug": "sign", "title": "AI Sign Translator", "repo": "AI-SIGN-TRANSLATOR", "category": "3D & AI", "summary": "Browser hand tracking and trainable sign classification.", "stack": ["MediaPipe", "TensorFlow.js", "React"], "liveUrl": "https://ai-sign-translator.vercel.app/" },
+  { "slug": "tafqeet", "title": "Tafqeet Desk · تفقيط", "repo": "tafqeet-desk", "category": "Tools & learning", "summary": "A portable desktop tool that writes Egyptian currency amounts in Arabic words.", "stack": ["Electron", "JavaScript"] },
+  { "slug": "masroufi", "title": "Masroufi · مصروفي", "repo": "masroufi", "category": "Platforms", "summary": "An EGP expense tracker with monthly budgets and category reports.", "stack": ["Expo", "React Native", "TypeScript"], "liveUrl": "https://youssef50505.github.io/masroufi/" },
+  { "slug": "sfas", "title": "SFAS", "repo": "SFAS", "category": "Platforms", "summary": "School finance administration with a web portal and mobile client.", "stack": ["Spring Boot", "Angular", "Flutter"] },
+  { "slug": "moneymate", "title": "MoneyMate", "repo": "moneymate", "category": "Platforms", "summary": "Personal finance dashboard for accounts, transactions and budgets.", "stack": ["FastAPI", "React", "PostgreSQL"] },
+  { "slug": "skyelite", "title": "SkyElite Private Jets", "repo": "SkyElite-Private-Jets", "category": "Platforms", "summary": "A charter booking platform for passengers and staff.", "stack": ["Spring Boot", "Angular"] },
+  { "slug": "medcore", "title": "MedCore", "repo": "java_mange_hospital", "category": "Platforms", "summary": "A hospital management desktop application.", "stack": ["Java", "Swing"] },
+  { "slug": "rx-reader", "title": "Rx Reader", "repo": "rx-reader", "category": "Platforms", "summary": "Prescription extraction and review with multiple readings.", "stack": ["FastAPI", "Python"], "status": "Fork" },
+  { "slug": "nasa", "title": "NASA Space Apps", "repo": "NASASPACEAPPS", "category": "3D & AI", "summary": "A Space Apps repository.", "stack": [] },
+  { "slug": "xo", "title": "XO Game", "repo": "xo-game", "category": "3D & AI", "summary": "A bilingual browser tic-tac-toe game.", "stack": ["HTML", "JavaScript"], "liveUrl": "https://youssef50505.github.io/xo-game/" },
+  { "slug": "briefing", "title": "F-35 Briefing", "repo": "pptx-f35", "category": "3D & AI", "summary": "An interactive presentation with a moving 3D model.", "stack": ["JavaScript", "model-viewer"], "liveUrl": "https://pptx-f35.vercel.app/" },
+  { "slug": "opscheck", "title": "OpsCheck", "repo": "opscheck", "category": "Tools & learning", "summary": "Read-only Linux health checks with text, JSON and HTML reports.", "stack": ["Bash"] },
+  { "slug": "sanad", "title": "Sanad", "repo": "sanad", "category": "Tools & learning", "summary": "A Git contribution audit tool.", "stack": ["Python", "Git"] },
+  { "slug": "spring", "title": "Spring", "repo": "Spring", "category": "Tools & learning", "summary": "An Arabic guide to Spring and Spring Boot.", "stack": ["HTML", "CSS"] },
+  { "slug": "spring-bank", "title": "Spring Bank MCQ", "repo": "Spring_bank_mcq", "category": "Tools & learning", "summary": "Spring Boot questions with Arabic explanations.", "stack": ["HTML"] },
+  { "slug": "physics", "title": "Physics Question Bank", "repo": "ph_bank", "category": "Tools & learning", "summary": "Physics questions with Arabic explanations.", "stack": ["HTML"] },
+  { "slug": "linux", "title": "Linux بالمصري", "repo": "linux-tasks-ar", "category": "Tools & learning", "summary": "An Egyptian Arabic Linux fundamentals workbook.", "stack": ["HTML", "Bash"], "liveUrl": "https://youssef50505.github.io/linux-tasks-ar/" },
+  { "slug": "dart", "title": "Dart Tasks", "repo": "dart_task_in_school_NTG", "category": "Tools & learning", "summary": "Introductory Dart exercises from the NTG Flutter track.", "stack": ["Dart"] },
+  { "slug": "flutter", "title": "Flutter Exam Solutions", "repo": "flutter_exam_sol", "category": "Tools & learning", "summary": "Arabic Flutter practical revision with code explanations.", "stack": ["Flutter", "Dart"] },
+  { "slug": "java", "title": "Java Tutorial", "repo": "java_tetorial", "category": "Tools & learning", "summary": "An Arabic Java reference with examples.", "stack": ["HTML", "Java"] },
+  { "slug": "java-guide", "title": "Java Project Guide", "repo": "hellow", "category": "Tools & learning", "summary": "Three Java project walkthroughs in Egyptian Arabic.", "stack": ["HTML", "Java"] },
+  { "slug": "library", "title": "Library", "repo": "library", "category": "Tools & learning", "summary": "Arabic documentation for a library management system.", "stack": ["Spring Boot", "Angular", "PostgreSQL"] },
+  { "slug": "spring-deck", "title": "Spring Presentation", "repo": "SringPPTX", "category": "Tools & learning", "summary": "A web presentation on Spring and Spring Boot.", "stack": ["HTML", "CSS"] },
+  { "slug": "dawai", "title": "DAWAI Presentation", "repo": "dawai-presentation", "category": "Tools & learning", "summary": "A digital medicine distribution pitch deck.", "stack": ["HTML", "CSS"] },
+  { "slug": "ntg", "title": "NTG Training", "repo": "traning_ntg", "category": "Tools & learning", "summary": "A responsive landing page practice project.", "stack": ["HTML", "CSS"] },
+  { "slug": "novatorem", "title": "Novatorem", "repo": "novatorem", "category": "Tools & learning", "summary": "A profile template fork.", "stack": [], "status": "Fork" },
+  { "slug": "final", "title": "Final Project Implement", "repo": "final-project-implement", "category": "Tools & learning", "summary": "A repository placeholder.", "stack": [], "status": "Placeholder" },
+  { "slug": "gh", "title": "gh", "repo": "gh", "category": "Tools & learning", "summary": "An empty repository.", "stack": [], "status": "Placeholder" }
+]

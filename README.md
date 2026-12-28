@@ -37,9 +37,9 @@ I build Arabic-first software across web, mobile, desktop and interactive 3D.
 
 <p align="center"><img src="assets/xo-dark.svg" alt="Animated tic-tac-toe game" width="760"></p>
 
-**[Play XO](https://youssef50505.github.io/xo-game/)** · [Source](https://github.com/youssef50505/xo-game) · [Arcade collection](arcade/index.html)
+**[Play XO](https://youssef50505.github.io/xo-game/)** · [Source](https://github.com/youssef50505/xo-game) · [Arcade collection](https://youssef50505.github.io/youssef50505/) · [Source](docs/index.html)
 
-XO is a bilingual browser game with a computer opponent. The arcade collection also includes memory matching and a reaction timer. Open its HTML file in a browser to play locally.
+XO is a bilingual browser game with a computer opponent. The arcade collection also includes memory matching and a reaction timer. Play the collection online or open its HTML file in a browser locally.
 
 ## Toolkit
 

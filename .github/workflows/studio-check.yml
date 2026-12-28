@@ -45,6 +45,7 @@ jobs:
         run: |
           python art/build_readme.py --check
           python art/build_motion.py
+          python scripts/sync_contributions.py
       - name: Install dependencies
         working-directory: studio
         run: npm ci
@@ -60,5 +61,5 @@ jobs:
           npm run test:e2e
       - name: Verify committed output is current
         run: |
-          git diff --exit-code -- README.md studio/index.html assets/motion docs/studio
-          test -z "$(git status --porcelain --untracked-files=all -- assets/motion docs/studio)"
+          git diff --exit-code -- README.md studio/index.html assets/motion studio/public docs/studio
+          test -z "$(git status --porcelain --untracked-files=all -- assets/motion studio/public docs/studio)"

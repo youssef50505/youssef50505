@@ -166,7 +166,9 @@ def chapter_html(i, c):
         if c["kind"] == "directory":
             body += directory()
         if c["kind"] == "contact":
-            body += picture("contributions", "Public contribution calendar", "../assets/")
+            body += ('<picture class="artwork"><source media="(prefers-color-scheme: dark)" '
+                     'srcset="/contributions-dark.svg"><img loading="lazy" '
+                     'src="/contributions-light.svg" alt="Public contribution calendar"></picture>')
             body += f'<p class="links"><a href="{EMAIL}">Email ↗</a> · <a href="{LINKEDIN}">LinkedIn ↗</a> · <a href="https://github.com/youssef50505">GitHub ↗</a></p>'
     next_link = f'<a class="next" href="#chapter-{i + 1:02}">Next chapter ↓</a>' if i < 25 else ""
     legacy = f'<span id="project/{c["project"]}" class="legacy-anchor"></span>' if c.get("model") else ""

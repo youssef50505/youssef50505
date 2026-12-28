@@ -21,6 +21,7 @@ Edit `content/projects.json` for project names, links, descriptions, stacks and 
 ```sh
 python art/build_motion.py
 python art/build_readme.py
+python scripts/sync_contributions.py
 cd studio
 npm run build
 ```

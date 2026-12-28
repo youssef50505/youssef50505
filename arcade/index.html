@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Youssef's Arcade</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#080e1c;color:#edf5fa;font:16px system-ui,sans-serif;min-height:100vh;background-image:linear-gradient(#152336 1px,transparent 1px),linear-gradient(90deg,#152336 1px,transparent 1px);background-size:32px 32px}
+main{max-width:720px;margin:auto;padding:32px 20px}h1{font-size:clamp(36px,8vw,64px);letter-spacing:-.06em;margin:8px 0}small{color:#62e2cc;letter-spacing:.18em}p{color:#aebdd1}nav{display:flex;gap:8px;flex-wrap:wrap;margin:24px 0}button{font:inherit;color:inherit;background:#172439;border:1px solid #36506a;border-radius:12px;padding:12px 16px;cursor:pointer}button:hover,button:focus-visible{border-color:#62e2cc;outline-color:#62e2cc}button[aria-pressed=true]{background:#18554f;border-color:#62e2cc}.panel{background:#101b2b;border:1px solid #31465d;border-radius:20px;padding:22px;box-shadow:0 20px 60px #0005}.board{display:grid;gap:10px;max-width:390px;margin:18px auto}.board button{aspect-ratio:1;padding:0;font-size:clamp(22px,6vw,42px);font-weight:700}.board button:disabled{opacity:1;cursor:default}.matched{background:#18554f}.status{min-height:28px;color:#62e2cc}.reaction{width:100%;min-height:180px;font-size:24px}.ready{background:#187967}.wait{background:#774128}a{color:#62e2cc}footer{margin:24px 0;color:#91a4bb}@media(prefers-reduced-motion:no-preference){button{transition:background .15s,border-color .15s,transform .15s}button:active{transform:scale(.97)}}
+</style>
+<main>
+<small>CAIRO / PLAY LAB</small>
+<h1>Arcade</h1>
+<p>Three small games. No account or network connection needed.</p>
+<nav aria-label="Choose a game" id="tabs"></nav>
+<section class="panel" aria-label="Game console">
+<h2 id="title"></h2><p id="rules"></p>
+<div id="game"></div><p class="status" id="status" aria-live="polite"></p>
+<button id="reset">Restart</button>
+</section>
+<footer><a href="https://github.com/youssef50505">GitHub profile</a> · Built with HTML, CSS and JavaScript</footer>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+const games=['Tic-tac-toe','Memory','Reaction'];
+let current=0,timer=null,locked=false;
+function shuffle(a){for(let i=a.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function setStatus(s){$('status').textContent=s}
+function board(cols){let b=document.createElement('div');b.className='board';b.style.gridTemplateColumns='repeat('+cols+',1fr)';$('game').append(b);return b}
+function tile(b,label,fn){let t=document.createElement('button');t.textContent=label;t.onclick=()=>fn(t);b.append(t);return t}
+function start(n){
+ clearTimeout(timer);current=n;locked=false;$('game').replaceChildren();
+ $('title').textContent=games[n];setStatus('');
+ [...$('tabs').children].forEach((t,i)=>t.setAttribute('aria-pressed',String(i===n)));
+ if(n===0) xo();if(n===1) memory();if(n===2) reaction();
+}
+function xo(){
+ $('rules').textContent='Two players take turns. Get three marks in a row.';
+ let cells=Array(9).fill(''),turn='X',done=false,b=board(3);
+ const lines=[[0,1,2],[3,4,5],[6,7,8],[0,3,6],[1,4,7],[2,5,8],[0,4,8],[2,4,6]];
+ for(let i=0;i<9;i++){let t=tile(b,'',el=>{
+  if(done||cells[i])return;cells[i]=turn;el.textContent=turn;el.style.color=turn==='X'?'#62e2cc':'#f9bd61';
+  if(lines.some(l=>l.every(k=>cells[k]===turn))){done=true;setStatus(turn+' wins!');return}
+  if(cells.every(Boolean)){done=true;setStatus('Draw.');return}
+  turn=turn==='X'?'O':'X';setStatus(turn+' to play');
+ });t.setAttribute('aria-label','Square '+(i+1))}
+ setStatus('X to play');
+}
+function memory(){
+ $('rules').textContent='Turn over two cards at a time and find all six pairs.';
+ const values=shuffle(['◆','●','▲','★','✦','■','◆','●','▲','★','✦','■']);
+ let first=null,pairs=0,moves=0,b=board(4);
+ values.forEach((v,i)=>{let t=tile(b,'?',el=>{
+  if(locked||el.disabled||el===first)return;el.textContent=v;el.setAttribute('aria-label',v);
+  if(!first){first=el;return}
+  moves++;let prev=first;first=null;
+  if(prev.textContent===v){prev.disabled=el.disabled=true;prev.classList.add('matched');el.classList.add('matched');pairs++;setStatus(pairs+'/6 pairs · '+moves+' moves');if(pairs===6)setStatus('Complete in '+moves+' moves!');}
+  else{locked=true;timer=setTimeout(()=>{prev.textContent=el.textContent='?';prev.setAttribute('aria-label','Hidden card');el.setAttribute('aria-label','Hidden card');locked=false},700);setStatus(pairs+'/6 pairs · '+moves+' moves')}
+ });t.setAttribute('aria-label','Hidden card '+(i+1))});
+ setStatus('0/6 pairs · 0 moves');
+}
+function reaction(){
+ $('rules').textContent='Press start, wait for green, then press as quickly as possible.';
+ let state='idle',when=0;
+ let t=tile($('game'),'Start',el=>{
+  if(state==='idle'){state='wait';el.textContent='Wait…';el.className='reaction wait';setStatus('Wait for green');timer=setTimeout(()=>{state='go';when=performance.now();el.textContent='Now!';el.className='reaction ready';setStatus('Go!')},1200+Math.random()*2800)}
+  else if(state==='wait'){clearTimeout(timer);state='idle';el.textContent='Try again';el.className='reaction';setStatus('Too early.')}
+  else{let ms=Math.round(performance.now()-when);state='idle';el.textContent='Play again';el.className='reaction';setStatus(ms+' ms')}
+ });t.className='reaction';
+}
+games.forEach((g,i)=>tile($('tabs'),g,()=>start(i)));
+$('reset').onclick=()=>start(current);start(0);
+</script>
+</html>

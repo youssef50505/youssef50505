@@ -97,12 +97,13 @@ def card(name, label, color, kind):
     <text x="22" y="179" fill="#8fa4b9" font-family="Consolas,monospace" font-size="10" letter-spacing="1">PROJECT / OPEN REPOSITORY</text>
     </svg>'''
 
-(OUT/"hero.svg").write_text(hero(),encoding="utf-8")
-for slug,name,label,color,kind in [
+if __name__ == "__main__":
+    (OUT/"hero.svg").write_text(hero(),encoding="utf-8")
+    for slug,name,label,color,kind in [
     ("pharma","PharmaCore","01 / HEALTH TECH","5ee3cc","blocks"),
     ("orbitx","ORBITX","02 / SPACE","f9bd61","orbit"),
     ("fahmak","Fahmak 3alena","03 / EDTECH","9fa9ff","blocks"),
     ("opticore","OptiCore 3D","04 / WEBGL","5ee3cc","fiber"),
     ("matn","Matn","05 / ARABIC NLP","f9bd61","text"),
     ("sign","AI Sign Translator","06 / AI VISION","9fa9ff","seal")]:
-    (OUT/f"{slug}.svg").write_text(card(name,label,color,kind),encoding="utf-8")
+        (OUT/f"{slug}.svg").write_text(card(name,label,color,kind),encoding="utf-8")
